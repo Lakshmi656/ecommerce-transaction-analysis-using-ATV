@@ -1,0 +1,1006 @@
+Transaction ID,Customer ID,Customer Name,Product ID,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Method,City
+TXN10001,CUST1143,Customer Ref 143,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-03-24 23:22:05,Card,Phoenix
+TXN10002,CUST1135,Customer Ref 135,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2026-04-28 23:43:51,Net Banking,Philadelphia
+TXN10003,CUST1143,Customer Ref 143,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2026-02-14 05:56:30,UPI,New York
+TXN10004,CUST1101,Customer Ref 101,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2025-08-14 04:21:56,Wallet,Houston
+TXN10005,CUST1043,Customer Ref 43,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-09-26 08:33:00,Wallet,San Diego
+TXN10006,CUST1084,Customer Ref 84,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2026-07-07 03:03:39,Wallet,Houston
+TXN10007,CUST1100,Customer Ref 100,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2025-12-24 15:24:41,Cash on Delivery,Phoenix
+TXN10008,CUST1018,Harper Garcia,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-06-09 08:34:34,Wallet,Dallas
+TXN10009,CUST1114,Customer Ref 114,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-06-23 11:03:39,Cash on Delivery,Los Angeles
+TXN10010,CUST1036,Scarlett Baker,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2026-06-17 05:40:59,UPI,San Antonio
+TXN10011,CUST1092,Customer Ref 92,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2026-07-18 12:50:21,UPI,San Jose
+TXN10012,CUST1072,Customer Ref 72,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2026-06-07 03:43:56,Card,Houston
+TXN10013,CUST1146,Customer Ref 146,PROD2003,Running Shoes,Fashion,2,65.0,130.0,2025-09-17 18:17:46,Card,Los Angeles
+TXN10014,CUST1001,Liam Neeson,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2025-08-20 06:21:36,Card,Dallas
+TXN10015,CUST1110,Customer Ref 110,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-01-05 16:27:56,Net Banking,Houston
+TXN10016,CUST1118,Customer Ref 118,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2025-07-20 04:34:59,,Philadelphia
+TXN10017,CUST1075,Customer Ref 75,PROD2001,Leather Wallet,Fashion,1,39.99,39.99,2026-03-14 08:48:57,Wallet,San Jose
+TXN10018,CUST1092,Customer Ref 92,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2025-12-01 12:55:51,Card,Chicago
+TXN10019,CUST1099,Customer Ref 99,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2026-03-28 13:25:49,Card,San Diego
+TXN10020,CUST1136,Customer Ref 136,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2026-04-21 18:04:45,Net Banking,Chicago
+TXN10021,CUST1036,Scarlett Baker,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-04-14 05:38:37,Net Banking,New York
+TXN10022,CUST1129,Customer Ref 129,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-08-13 20:24:51,Net Banking,New York
+TXN10023,CUST1083,Customer Ref 83,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,3,45.0,135.0,2025-10-09 03:47:25,Net Banking,New York
+TXN10024,CUST1045,Customer Ref 45,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-08-09 14:19:36,Cash on Delivery,San Diego
+TXN10025,CUST1092,Customer Ref 92,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2025-10-01 22:46:43,UPI,San Jose
+TXN10026,CUST1073,Customer Ref 73,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2025-07-31 08:00:25,Cash on Delivery,San Diego
+TXN10027,CUST1116,Customer Ref 116,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-01-04 05:01:55,UPI,Dallas
+TXN10028,CUST1081,Customer Ref 81,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2025-09-23 09:03:42,Cash on Delivery,Phoenix
+TXN10029,CUST1069,Customer Ref 69,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2025-09-27 16:20:59,Net Banking,Phoenix
+TXN10030,CUST1015,Daniel Harris,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2025-09-22 15:43:39,Card,New York
+TXN10031,CUST1093,Customer Ref 93,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2026-03-26 10:55:15,UPI,Chicago
+TXN10032,CUST1015,Daniel Harris,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2025-09-13 07:35:26,UPI,San Diego
+TXN10033,CUST1096,Customer Ref 96,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2026-03-25 21:20:06,Card,San Diego
+TXN10034,CUST1140,Customer Ref 140,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2026-03-15 02:34:59,Net Banking,San Diego
+TXN10035,CUST1053,Customer Ref 53,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2026-05-30 04:14:23,Wallet,
+TXN10036,CUST1058,Customer Ref 58,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-05-01 12:52:13,Cash on Delivery,Los Angeles
+TXN10037,CUST1013,Alexander Jackson,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2025-11-10 22:19:43,Wallet,Houston
+TXN10038,CUST1010,Sophia Taylor,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2026-02-11 12:59:56,Card,San Jose
+TXN10039,CUST1146,Customer Ref 146,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2026-06-20 15:22:05,Card,San Diego
+TXN10040,CUST1056,Customer Ref 56,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2026-07-04 19:54:38,Wallet,Chicago
+TXN10041,CUST1106,Customer Ref 106,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2026-01-05 05:42:50,Cash on Delivery,Philadelphia
+TXN10042,CUST1060,Customer Ref 60,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2025-11-21 15:40:45,Wallet,Houston
+TXN10043,CUST1090,Customer Ref 90,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-04-14 08:00:11,Card,Philadelphia
+TXN10044,CUST1007,James Miller,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2025-09-17 05:19:00,UPI,Dallas
+TXN10045,CUST1031,Matthew Lopez,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2025-10-16 20:47:57,UPI,San Jose
+TXN10046,CUST1012,Mia Thomas,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2026-07-18 18:16:58,UPI,Houston
+TXN10047,CUST1126,Customer Ref 126,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-06-14 22:39:32,Card,Philadelphia
+TXN10048,CUST1043,Customer Ref 43,PROD3005,Chef Knife Set,Home & Kitchen,2,135.0,270.0,2026-02-15 23:31:59,Wallet,Chicago
+TXN10049,CUST1140,Customer Ref 140,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2026-07-04 20:57:04,Cash on Delivery,Houston
+TXN10050,CUST1033,Jackson Scott,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2025-09-08 14:25:29,Card,San Jose
+TXN10051,CUST1014,Charlotte White,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-02-08 06:16:08,Net Banking,San Jose
+TXN10052,CUST1050,Customer Ref 50,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2026-03-05 10:54:10,Card,Chicago
+TXN10053,CUST1042,Customer Ref 42,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-07-06 17:15:41,UPI,Los Angeles
+TXN10011,CUST1092,Customer Ref 92,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2026-07-18 12:50:21,UPI,San Jose
+TXN10054,CUST1080,Customer Ref 80,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2025-09-15 13:07:42,Net Banking,New York
+TXN10055,CUST1056,Customer Ref 56,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2026-03-25 00:38:32,Wallet,New York
+TXN10056,CUST1066,Customer Ref 66,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2026-01-28 20:46:54,Net Banking,San Diego
+TXN10057,CUST1101,Customer Ref 101,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2025-09-16 17:37:27,UPI,Los Angeles
+TXN10058,CUST1001,Liam Neeson,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2026-06-18 03:08:30,Wallet,Chicago
+TXN10059,CUST1131,Customer Ref 131,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2025-10-21 16:02:44,Cash on Delivery,Philadelphia
+TXN10060,CUST1146,Customer Ref 146,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-05-13 01:14:27,Cash on Delivery,San Diego
+TXN10061,CUST1029,Logan King,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2026-01-05 02:48:06,Wallet,Dallas
+TXN10062,CUST1002,Emma Watson,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2026-04-21 18:50:52,Cash on Delivery,Philadelphia
+TXN10063,CUST1135,Customer Ref 135,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2026-01-11 11:16:16,Wallet,Chicago
+TXN10064,CUST1138,Customer Ref 138,PROD2001,Leather Wallet,Fashion,2,39.99,79.98,2025-10-17 17:23:38,Cash on Delivery,Dallas
+TXN10065,CUST1070,Customer Ref 70,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2026-03-01 20:26:46,Cash on Delivery,San Diego
+TXN10066,CUST1109,Customer Ref 109,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2025-11-16 01:15:24,UPI,Los Angeles
+TXN10067,CUST1106,Customer Ref 106,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2026-01-04 07:50:26,UPI,Phoenix
+TXN10068,CUST1031,Matthew Lopez,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-11-22 16:58:37,Net Banking,San Jose
+TXN10069,CUST1122,Customer Ref 122,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2025-09-14 12:51:37,Net Banking,Dallas
+TXN10070,CUST1114,Customer Ref 114,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2025-12-13 04:42:04,Cash on Delivery,San Antonio
+TXN10071,CUST1008,Isabella Wilson,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2025-11-05 04:23:50,Card,Los Angeles
+TXN10072,CUST1059,Customer Ref 59,PROD1002,Bluetooth Speaker,Electronics,3,59.99,179.97,2025-08-12 20:48:09,Net Banking,Houston
+TXN10073,CUST1070,Customer Ref 70,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2026-06-25 21:56:10,Net Banking,Philadelphia
+TXN10074,CUST1037,John Doe,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2025-12-30 22:19:53,Card,Houston
+TXN10075,CUST1027,Sebastian Allen,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2026-07-19 04:19:30,Net Banking,San Diego
+TXN10076,CUST1029,Logan King,PROD3002,Air Fryer,Home & Kitchen,4,120.0,480.0,2026-02-22 13:56:02,UPI,San Jose
+TXN10077,CUST1046,Customer Ref 46,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2026-04-16 07:22:11,Card,San Antonio
+TXN10078,CUST1083,Customer Ref 83,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2026-02-11 12:30:07,Wallet,Phoenix
+TXN10079,CUST1037,John Doe,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-11-27 16:33:49,Net Banking,New York
+TXN10080,CUST1144,Customer Ref 144,PROD5001,Yoga Mat,Sports & Outdoors,3,29.99,89.97,2025-09-01 06:48:48,Net Banking,Los Angeles
+TXN10081,CUST1055,Customer Ref 55,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2025-09-06 03:03:00,Cash on Delivery,New York
+TXN10082,CUST1070,Customer Ref 70,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2025-09-17 19:14:07,Wallet,Dallas
+TXN10083,CUST1103,Customer Ref 103,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2026-02-12 06:03:30,Card,New York
+TXN10084,CUST1075,Customer Ref 75,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2025-08-02 11:30:25,Card,New York
+TXN10085,CUST1038,Jane Smith,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2026-05-11 17:33:05,Wallet,San Diego
+TXN10086,CUST1085,Customer Ref 85,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2026-05-30 02:05:34,Wallet,New York
+TXN10087,CUST1115,Customer Ref 115,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2025-11-09 23:23:37,Card,San Jose
+TXN10088,CUST1056,Customer Ref 56,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2026-02-07 15:46:48,,New York
+TXN10089,CUST1009,Benjamin Moore,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-05-23 17:24:52,UPI,Los Angeles
+TXN10090,CUST1015,Daniel Harris,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2025-11-25 18:30:57,Cash on Delivery,Philadelphia
+TXN10091,CUST1135,Customer Ref 135,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-01-19 10:11:41,Cash on Delivery,Houston
+TXN10092,CUST1079,Customer Ref 79,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-10-05 05:04:31,Cash on Delivery,San Diego
+TXN10093,CUST1134,Customer Ref 134,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2025-08-16 15:22:07,Wallet,San Diego
+TXN10094,CUST1112,Customer Ref 112,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2026-05-01 00:01:49,Net Banking,Chicago
+TXN10095,CUST1004,Olivia Johnson,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2026-01-31 22:22:22,Card,New York
+TXN10096,CUST1111,Customer Ref 111,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-06-27 11:51:26,Net Banking,Chicago
+TXN10097,CUST1104,Customer Ref 104,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2026-05-13 02:36:33,Net Banking,Los Angeles
+TXN10098,CUST1133,Customer Ref 133,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2026-04-05 17:48:39,Wallet,Dallas
+TXN10099,CUST1095,Customer Ref 95,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,1,24.99,24.99,2026-06-22 14:36:22,Net Banking,San Diego
+TXN10100,CUST1032,Ella Hill,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2026-03-19 20:05:50,Card,San Jose
+TXN10101,CUST1062,Customer Ref 62,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-05-19 14:29:56,Wallet,San Diego
+TXN10102,CUST1133,Customer Ref 133,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-05-18 10:53:03,Cash on Delivery,Chicago
+TXN10103,CUST1046,Customer Ref 46,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2025-08-02 18:05:45,Net Banking,Phoenix
+TXN10104,CUST1036,Scarlett Baker,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2025-08-11 03:24:55,Net Banking,San Diego
+TXN10105,CUST1109,Customer Ref 109,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2025-10-03 09:31:44,Net Banking,San Diego
+TXN10106,CUST1041,Customer Ref 41,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2026-03-18 04:55:38,Cash on Delivery,San Diego
+TXN10107,CUST1137,Customer Ref 137,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2026-07-16 03:00:05,Card,New York
+TXN10108,CUST1093,Customer Ref 93,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-04-21 03:33:43,Cash on Delivery,San Antonio
+TXN10109,CUST1092,Customer Ref 92,PROD3005,Chef Knife Set,Home & Kitchen,2,135.0,270.0,2025-10-29 03:13:06,UPI,Chicago
+TXN10110,CUST1042,Customer Ref 42,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-07-03 08:47:08,Net Banking,San Antonio
+TXN10111,CUST1009,Benjamin Moore,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2025-11-06 18:34:18,Card,Philadelphia
+TXN10112,CUST1013,Alexander Jackson,PROD4001,Ergonomic Desk Chair,Office Supplies,2,189.99,379.98,2026-04-29 08:01:31,Net Banking,San Diego
+TXN10113,CUST1144,Customer Ref 144,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-10-09 18:02:29,Cash on Delivery,
+TXN10114,CUST1100,Customer Ref 100,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2026-05-27 11:45:51,Wallet,Dallas
+TXN10115,CUST1116,Customer Ref 116,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2026-01-06 11:40:38,Wallet,New York
+TXN10116,CUST1128,Customer Ref 128,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2025-11-25 09:58:07,Wallet,Los Angeles
+TXN10117,CUST1125,Customer Ref 125,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2026-07-06 10:13:13,Net Banking,San Diego
+TXN10118,CUST1083,Customer Ref 83,PROD5005,Hiking Backpack,Sports & Outdoors,1,75.0,75.0,2026-05-13 12:54:09,Wallet,Phoenix
+TXN10119,CUST1079,Customer Ref 79,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2026-06-15 03:36:38,Wallet,Dallas
+TXN10120,CUST1078,Customer Ref 78,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2025-11-21 14:58:18,Net Banking,San Jose
+TXN10121,CUST1129,Customer Ref 129,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-06-30 19:35:20,Card,Dallas
+TXN10451,CUST1121,Customer Ref 121,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2026-01-06 04:05:14,Net Banking,Phoenix
+TXN10122,CUST1058,Customer Ref 58,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2026-02-10 02:49:10,Wallet,Phoenix
+TXN10123,CUST1012,Mia Thomas,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2026-03-10 20:27:09,UPI,Dallas
+TXN10124,CUST1012,Mia Thomas,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2026-04-04 14:48:04,Cash on Delivery,San Antonio
+TXN10125,CUST1026,Elizabeth Hall,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-12-23 13:01:11,Card,San Diego
+TXN10126,CUST1024,Emily Lee,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2026-04-23 11:53:25,UPI,Houston
+TXN10127,CUST1095,Customer Ref 95,PROD1001,Wireless Mouse,Electronics,2,25.0,50.0,2026-05-08 20:19:48,Cash on Delivery,New York
+TXN10128,CUST1138,Customer Ref 138,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2025-10-10 19:03:18,Wallet,New York
+TXN10129,CUST1097,Customer Ref 97,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2026-07-05 12:08:15,UPI,Philadelphia
+TXN10130,CUST1086,Customer Ref 86,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2026-05-15 05:12:19,Net Banking,San Diego
+TXN10131,CUST1145,Customer Ref 145,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2026-04-03 05:04:31,Net Banking,San Jose
+TXN10132,CUST1023,Oliver Lewis,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-09-18 18:14:13,Card,San Antonio
+TXN10133,CUST1020,Evelyn Robinson,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2026-04-18 04:23:13,UPI,San Antonio
+TXN10134,CUST1032,Ella Hill,PROD3002,Air Fryer,Home & Kitchen,1,120.0,120.0,2026-05-09 16:20:01,UPI,San Diego
+TXN10135,CUST1117,Customer Ref 117,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2025-12-16 18:00:59,Cash on Delivery,Philadelphia
+TXN10136,CUST1140,Customer Ref 140,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-05-06 14:48:06,Wallet,Chicago
+TXN10137,CUST1093,Customer Ref 93,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2026-04-15 19:09:52,Wallet,Houston
+TXN10138,CUST1054,Customer Ref 54,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-06-21 22:58:59,Card,Los Angeles
+TXN10139,CUST1050,Customer Ref 50,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2025-12-06 06:30:32,Cash on Delivery,New York
+TXN10140,CUST1090,Customer Ref 90,PROD4004,Gel Pen Pack (10 colors),Office Supplies,4,12.0,48.0,2025-08-18 16:44:02,Net Banking,San Jose
+TXN10141,CUST1119,Customer Ref 119,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-03-10 00:31:35,UPI,Houston
+TXN10142,CUST1044,Customer Ref 44,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2025-07-24 21:41:10,Card,Los Angeles
+TXN10143,CUST1115,Customer Ref 115,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-07-28 16:37:52,Cash on Delivery,Dallas
+TXN10144,CUST1083,Customer Ref 83,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2025-10-26 22:50:55,Cash on Delivery,Philadelphia
+TXN10145,CUST1070,Customer Ref 70,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-01-26 09:47:19,Cash on Delivery,San Antonio
+TXN10146,CUST1126,Customer Ref 126,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2026-01-06 06:40:00,Cash on Delivery,Los Angeles
+TXN10147,CUST1013,Alexander Jackson,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2025-08-22 05:36:07,Wallet,Los Angeles
+TXN10148,CUST1015,Daniel Harris,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-03-16 11:39:36,UPI,San Antonio
+TXN10149,CUST1015,Daniel Harris,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-03-02 21:45:28,Wallet,Houston
+TXN10150,CUST1123,Customer Ref 123,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-06-02 12:20:51,Wallet,Los Angeles
+TXN10151,CUST1078,Customer Ref 78,PROD3003,Blender,Home & Kitchen,2,49.99,99.98,2025-11-13 13:35:09,UPI,Phoenix
+TXN10152,CUST1133,Customer Ref 133,PROD5005,Hiking Backpack,Sports & Outdoors,1,75.0,75.0,2026-07-02 16:08:59,Wallet,Houston
+TXN10153,CUST1051,Customer Ref 51,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2025-10-10 02:39:58,Net Banking,New York
+TXN10154,CUST1035,Levi Adams,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2025-10-15 19:48:26,Wallet,Los Angeles
+TXN10155,CUST1030,Avery Wright,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2026-01-12 05:17:51,Wallet,Chicago
+TXN10156,CUST1057,Customer Ref 57,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2025-08-22 11:39:32,Wallet,Los Angeles
+TXN10157,CUST1004,Olivia Johnson,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2025-11-10 01:41:12,Net Banking,New York
+TXN10158,CUST1141,Customer Ref 141,PROD3005,Chef Knife Set,Home & Kitchen,2,135.0,270.0,2026-03-25 14:41:46,Cash on Delivery,Chicago
+TXN10159,CUST1038,Jane Smith,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-04-19 18:45:45,Cash on Delivery,Philadelphia
+TXN10160,CUST1096,Customer Ref 96,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2025-09-12 14:36:25,Cash on Delivery,San Jose
+TXN10161,CUST1061,Customer Ref 61,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2025-10-16 00:40:12,UPI,Houston
+TXN10162,CUST1056,Customer Ref 56,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2026-06-18 12:03:08,Cash on Delivery,Los Angeles
+TXN10163,CUST1093,Customer Ref 93,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2025-11-19 13:18:31,Net Banking,Houston
+TXN10164,CUST1029,Logan King,PROD5001,Yoga Mat,Sports & Outdoors,3,29.99,89.97,2025-09-09 10:36:55,Card,San Diego
+TXN10165,CUST1106,Customer Ref 106,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-05-17 00:15:13,UPI,San Diego
+TXN10166,CUST1023,Oliver Lewis,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2025-09-29 11:02:23,Card,Phoenix
+TXN10167,CUST1132,Customer Ref 132,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2026-06-19 01:12:17,Net Banking,Philadelphia
+TXN10168,CUST1067,Customer Ref 67,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2025-10-06 01:40:18,Net Banking,San Jose
+TXN10169,CUST1106,Customer Ref 106,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-01-29 00:13:44,Net Banking,San Antonio
+TXN10170,CUST1002,Emma Watson,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2025-09-08 03:37:00,Cash on Delivery,New York
+TXN10171,CUST1057,Customer Ref 57,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,1,24.99,24.99,2026-01-30 22:50:46,Wallet,Los Angeles
+TXN10172,CUST1028,Sofia Young,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2026-05-18 06:33:07,Cash on Delivery,San Diego
+TXN10173,CUST1072,Customer Ref 72,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-12-20 16:27:05,UPI,Dallas
+TXN10174,CUST1046,Customer Ref 46,PROD3005,Chef Knife Set,Home & Kitchen,1,135.0,135.0,2025-10-13 07:09:59,UPI,Dallas
+TXN10175,CUST1006,Ava Davis,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2025-12-23 00:37:59,Cash on Delivery,San Diego
+TXN10176,CUST1077,Customer Ref 77,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2026-06-01 18:17:38,UPI,Dallas
+TXN10177,CUST1011,Lucas Anderson,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2025-08-01 21:21:32,UPI,Los Angeles
+TXN10178,CUST1044,Customer Ref 44,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2025-07-28 20:55:14,Wallet,New York
+TXN10179,CUST1042,Customer Ref 42,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-02-05 14:02:16,UPI,Phoenix
+TXN10180,CUST1103,Customer Ref 103,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2025-09-28 01:55:02,Net Banking,Houston
+TXN10181,CUST1094,Customer Ref 94,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-02-01 19:22:35,Card,Houston
+TXN10182,CUST1124,Customer Ref 124,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2025-11-15 01:09:01,Cash on Delivery,Philadelphia
+TXN10183,CUST1089,Customer Ref 89,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-04-13 07:59:49,UPI,Houston
+TXN10184,CUST1040,Alice Cooper,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-01-26 08:19:45,Cash on Delivery,San Diego
+TXN10185,CUST1126,Customer Ref 126,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-02-02 08:33:05,Wallet,Philadelphia
+TXN10186,CUST1093,Customer Ref 93,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-10-09 02:38:06,UPI,Philadelphia
+TXN10187,CUST1010,Sophia Taylor,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2026-04-02 02:27:50,Cash on Delivery,San Jose
+TXN10188,CUST1011,Lucas Anderson,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2025-07-29 22:16:23,Card,Los Angeles
+TXN10189,CUST1113,Customer Ref 113,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2026-06-07 03:05:52,Wallet,San Jose
+TXN10190,CUST1107,Customer Ref 107,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-06-09 09:47:13,Card,Dallas
+TXN10191,CUST1071,Customer Ref 71,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2026-06-04 15:06:03,UPI,Chicago
+TXN10192,CUST1139,Customer Ref 139,PROD1001,Wireless Mouse,Electronics,2,25.0,50.0,2026-06-29 14:22:24,Wallet,Los Angeles
+TXN10193,CUST1143,Customer Ref 143,PROD2004,Classic Sunglasses,Fashion,1,45.0,45.0,2026-07-08 01:16:05,Wallet,Los Angeles
+TXN10194,CUST1129,Customer Ref 129,PROD3002,Air Fryer,Home & Kitchen,1,120.0,120.0,2026-06-14 11:52:31,Net Banking,Philadelphia
+TXN10195,CUST1007,James Miller,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-11-08 15:07:28,Cash on Delivery,Phoenix
+TXN10196,CUST1016,Amelia Martin,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2025-09-13 10:35:24,UPI,San Diego
+TXN10197,CUST1134,Customer Ref 134,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2026-02-22 01:10:52,Card,Chicago
+TXN10198,CUST1075,Customer Ref 75,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2025-12-19 06:19:45,Cash on Delivery,San Antonio
+TXN10199,CUST1048,Customer Ref 48,PROD4005,Monitor Stand,Office Supplies,2,34.99,69.98,2025-10-19 09:18:48,UPI,New York
+TXN10056,CUST1066,Customer Ref 66,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2026-01-28 20:46:54,Net Banking,San Diego
+TXN10200,CUST1053,Customer Ref 53,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-07-09 06:13:27,Net Banking,San Antonio
+TXN10201,CUST1062,Customer Ref 62,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2026-06-09 05:26:14,Card,Philadelphia
+TXN10202,CUST1003,Noah Smith,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2026-05-16 05:48:59,UPI,San Diego
+TXN10203,CUST1062,Customer Ref 62,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2026-03-06 03:05:35,Net Banking,New York
+TXN10204,CUST1135,Customer Ref 135,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2026-07-04 23:43:23,Net Banking,Chicago
+TXN10205,CUST1130,Customer Ref 130,PROD2005,Cotton T-Shirt,Fashion,3,19.99,59.97,2025-12-17 23:31:28,Card,San Diego
+TXN10206,CUST1080,Customer Ref 80,PROD3002,Air Fryer,Home & Kitchen,4,120.0,480.0,2025-12-31 09:51:26,Card,San Diego
+TXN10207,CUST1082,Customer Ref 82,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-11-14 01:14:08,Card,Phoenix
+TXN10208,CUST1037,John Doe,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-04-23 07:27:42,Wallet,Houston
+TXN10209,CUST1147,Customer Ref 147,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2025-10-16 17:40:57,Net Banking,Philadelphia
+TXN10210,CUST1036,Scarlett Baker,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-03-28 23:12:48,UPI,San Jose
+TXN10211,CUST1044,Customer Ref 44,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2026-06-03 20:49:13,Wallet,San Jose
+TXN10212,CUST1081,Customer Ref 81,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2025-12-09 04:45:25,Card,Philadelphia
+TXN10213,CUST1094,Customer Ref 94,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2026-01-04 16:53:15,Cash on Delivery,Chicago
+TXN10214,CUST1125,Customer Ref 125,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2025-09-23 12:43:33,Card,New York
+TXN10215,CUST1068,Customer Ref 68,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2025-08-28 08:39:43,Net Banking,San Jose
+TXN10216,CUST1033,Jackson Scott,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2026-04-04 07:56:09,UPI,Dallas
+TXN10217,CUST1140,Customer Ref 140,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-05-26 10:22:34,Cash on Delivery,Philadelphia
+TXN10218,CUST1124,Customer Ref 124,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2025-11-09 20:48:20,UPI,Phoenix
+TXN10219,CUST1082,Customer Ref 82,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2025-07-24 04:44:06,Cash on Delivery,Philadelphia
+TXN10220,CUST1083,Customer Ref 83,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2025-07-26 16:35:55,Net Banking,New York
+TXN10221,CUST1062,Customer Ref 62,PROD5004,Sleeping Bag,Sports & Outdoors,3,39.99,119.97,2026-04-07 23:20:52,Wallet,Los Angeles
+TXN10222,CUST1131,Customer Ref 131,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,1,24.99,24.99,2025-11-01 15:45:05,Cash on Delivery,San Jose
+TXN10223,CUST1024,Emily Lee,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2026-07-16 07:56:43,Wallet,Houston
+TXN10224,CUST1018,Harper Garcia,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2025-12-17 09:06:58,Net Banking,New York
+TXN10225,CUST1093,Customer Ref 93,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2025-09-26 05:05:50,UPI,Los Angeles
+TXN10226,CUST1058,Customer Ref 58,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2026-06-10 23:00:49,Cash on Delivery,New York
+TXN10227,CUST1069,Customer Ref 69,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2026-07-17 03:03:43,Net Banking,Dallas
+TXN10228,CUST1037,John Doe,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,4,45.0,180.0,2025-08-30 17:30:15,Cash on Delivery,New York
+TXN10229,CUST1068,Customer Ref 68,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2025-10-27 00:27:28,UPI,San Jose
+TXN10230,CUST1126,Customer Ref 126,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2026-07-18 04:57:01,Net Banking,Chicago
+TXN10231,CUST1029,Logan King,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-08-06 19:19:50,Wallet,New York
+TXN10232,CUST1108,Customer Ref 108,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2026-04-03 21:35:21,UPI,Philadelphia
+TXN10233,CUST1146,Customer Ref 146,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-03-13 07:49:10,UPI,Philadelphia
+TXN10234,CUST1114,Customer Ref 114,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-01-04 00:14:22,Net Banking,San Antonio
+TXN10235,CUST1037,John Doe,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2026-06-22 14:44:13,Net Banking,San Diego
+TXN10236,CUST1113,Customer Ref 113,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-09-23 08:23:33,UPI,Philadelphia
+TXN10237,CUST1081,Customer Ref 81,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2025-12-07 03:28:46,Net Banking,Dallas
+TXN10238,CUST1082,Customer Ref 82,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-09-08 13:27:30,Net Banking,Chicago
+TXN10239,CUST1025,Samuel Walker,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2026-07-06 15:17:20,Net Banking,Dallas
+TXN10240,CUST1143,Customer Ref 143,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2026-06-20 21:17:54,Card,Phoenix
+TXN10241,CUST1041,Customer Ref 41,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2026-07-08 16:43:01,Net Banking,Phoenix
+TXN10242,CUST1076,Customer Ref 76,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2026-05-08 08:03:15,Wallet,San Diego
+TXN10243,CUST1070,Customer Ref 70,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2025-09-05 11:42:36,Card,Dallas
+TXN10244,CUST1005,William Brown,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2026-01-04 09:57:21,,San Antonio
+TXN10245,CUST1059,Customer Ref 59,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2026-03-08 05:23:18,Net Banking,Philadelphia
+TXN10246,CUST1082,Customer Ref 82,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2026-05-26 23:05:40,UPI,Los Angeles
+TXN10247,CUST1007,James Miller,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2026-06-19 01:50:37,Wallet,San Antonio
+TXN10248,CUST1032,Ella Hill,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-08-17 10:31:40,UPI,Phoenix
+TXN10249,CUST1093,Customer Ref 93,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2025-11-21 11:04:19,Wallet,San Jose
+TXN10250,CUST1110,Customer Ref 110,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-10-02 10:26:10,Wallet,Philadelphia
+TXN10251,CUST1118,Customer Ref 118,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-03-30 18:27:29,Cash on Delivery,San Diego
+TXN10252,CUST1082,Customer Ref 82,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2025-08-26 19:01:46,Net Banking,New York
+TXN10253,CUST1025,Samuel Walker,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-03-31 01:35:44,Card,San Diego
+TXN10254,CUST1096,Customer Ref 96,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2025-10-16 17:09:59,Card,Chicago
+TXN10255,CUST1099,Customer Ref 99,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2025-09-03 20:48:43,Wallet,Phoenix
+TXN10256,CUST1129,Customer Ref 129,PROD3003,Blender,Home & Kitchen,2,49.99,99.98,2026-04-23 06:21:54,Card,Chicago
+TXN10257,CUST1067,Customer Ref 67,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-09-11 16:52:00,Cash on Delivery,Dallas
+TXN10258,CUST1129,Customer Ref 129,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2026-02-24 10:07:59,Wallet,Dallas
+TXN10259,CUST1142,Customer Ref 142,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2025-09-05 21:56:32,UPI,Los Angeles
+TXN10260,CUST1096,Customer Ref 96,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-04-07 08:58:50,Cash on Delivery,New York
+TXN10261,CUST1054,Customer Ref 54,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2025-08-19 04:17:11,Card,Phoenix
+TXN10262,CUST1054,Customer Ref 54,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2025-09-23 06:02:48,Net Banking,San Diego
+TXN10263,CUST1145,Customer Ref 145,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-10-16 11:33:20,Cash on Delivery,Phoenix
+TXN10264,CUST1116,Customer Ref 116,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-07-02 01:01:46,UPI,Houston
+TXN10265,CUST1017,Henry Thompson,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-06-17 19:30:26,Cash on Delivery,Los Angeles
+TXN10266,CUST1029,Logan King,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2026-06-13 16:29:29,Net Banking,Dallas
+TXN10267,CUST1088,Customer Ref 88,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2025-08-11 02:23:59,Net Banking,Phoenix
+TXN10268,CUST1142,Customer Ref 142,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-12-20 22:14:31,Wallet,Phoenix
+TXN10269,CUST1056,Customer Ref 56,PROD4005,Monitor Stand,Office Supplies,2,34.99,69.98,2025-12-22 12:41:10,UPI,San Antonio
+TXN10270,CUST1126,Customer Ref 126,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2026-04-24 07:32:08,Card,San Antonio
+TXN10271,CUST1087,Customer Ref 87,PROD2003,Running Shoes,Fashion,2,65.0,130.0,2026-06-20 21:59:42,Net Banking,Philadelphia
+TXN10272,CUST1037,John Doe,PROD5004,Sleeping Bag,Sports & Outdoors,3,39.99,119.97,2025-12-10 01:26:06,Wallet,San Antonio
+TXN10781,CUST1012,Mia Thomas,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2025-10-27 07:42:42,Wallet,Chicago
+TXN10273,CUST1041,Customer Ref 41,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-05-14 21:35:50,Wallet,Los Angeles
+TXN10121,CUST1129,Customer Ref 129,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-06-30 19:35:20,Card,Dallas
+TXN10274,CUST1032,Ella Hill,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-07-22 02:19:08,Wallet,Philadelphia
+TXN10275,CUST1062,Customer Ref 62,PROD4004,Gel Pen Pack (10 colors),Office Supplies,3,12.0,36.0,2025-12-01 08:50:19,Wallet,Phoenix
+TXN10276,CUST1072,Customer Ref 72,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-10-17 22:22:31,Card,San Jose
+TXN10277,CUST1145,Customer Ref 145,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-12-18 00:38:27,Wallet,Phoenix
+TXN10278,CUST1067,Customer Ref 67,PROD4004,Gel Pen Pack (10 colors),Office Supplies,3,12.0,36.0,2025-08-28 21:12:23,Card,Houston
+TXN10279,CUST1013,Alexander Jackson,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2026-07-03 15:02:13,Net Banking,Dallas
+TXN10280,CUST1012,Mia Thomas,PROD2003,Running Shoes,Fashion,2,65.0,130.0,2025-11-01 04:26:35,UPI,Philadelphia
+TXN10281,CUST1095,Customer Ref 95,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2025-10-16 20:20:32,Wallet,Chicago
+TXN10282,CUST1054,Customer Ref 54,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2025-12-20 20:18:43,Wallet,Chicago
+TXN10283,CUST1064,Customer Ref 64,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,3,45.0,135.0,2026-03-20 02:15:24,Net Banking,Los Angeles
+TXN10284,CUST1074,Customer Ref 74,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2026-05-17 12:30:51,Net Banking,Dallas
+TXN10285,CUST1086,Customer Ref 86,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2025-12-29 13:20:16,UPI,Chicago
+TXN10286,CUST1106,Customer Ref 106,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-01-05 12:11:27,UPI,Dallas
+TXN10287,CUST1133,Customer Ref 133,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2025-08-06 07:25:12,Wallet,Los Angeles
+TXN10288,CUST1021,David Clark,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2026-06-15 05:23:10,Net Banking,Dallas
+TXN10289,CUST1071,Customer Ref 71,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2025-11-14 16:09:07,Cash on Delivery,Phoenix
+TXN10290,CUST1022,Abigail Rodriguez,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2026-02-06 05:46:15,Card,Houston
+TXN10291,CUST1002,Emma Watson,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-05-31 05:39:02,Net Banking,Houston
+TXN10292,CUST1020,Evelyn Robinson,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2026-01-25 05:29:21,Cash on Delivery,Dallas
+TXN10293,CUST1139,Customer Ref 139,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-08-29 05:18:48,Cash on Delivery,Philadelphia
+TXN10294,CUST1043,Customer Ref 43,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2025-08-19 19:22:36,Card,Los Angeles
+TXN10295,CUST1125,Customer Ref 125,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2026-05-31 10:09:28,Card,Los Angeles
+TXN10296,CUST1119,Customer Ref 119,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-01-09 08:43:00,Card,Chicago
+TXN10297,CUST1113,Customer Ref 113,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2025-10-24 10:00:26,Wallet,Phoenix
+TXN10298,CUST1084,Customer Ref 84,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2026-05-05 17:57:25,UPI,Los Angeles
+TXN10299,CUST1005,William Brown,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2025-12-01 00:15:45,Cash on Delivery,San Antonio
+TXN10300,CUST1058,Customer Ref 58,PROD5005,Hiking Backpack,Sports & Outdoors,1,75.0,75.0,2025-11-28 13:45:14,Wallet,San Antonio
+TXN10301,CUST1132,Customer Ref 132,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-06-14 06:43:06,Card,San Diego
+TXN10302,CUST1117,Customer Ref 117,PROD1001,Wireless Mouse,Electronics,2,25.0,50.0,2026-01-18 01:41:56,Net Banking,Chicago
+TXN10303,CUST1148,Customer Ref 148,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-06-14 00:07:51,Net Banking,New York
+TXN10304,CUST1092,Customer Ref 92,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2026-05-24 06:15:50,Wallet,Houston
+TXN10305,CUST1146,Customer Ref 146,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2025-12-24 17:07:47,Wallet,Houston
+TXN10306,CUST1075,Customer Ref 75,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2026-03-28 07:32:10,Cash on Delivery,San Antonio
+TXN10307,CUST1047,Customer Ref 47,PROD2001,Leather Wallet,Fashion,2,39.99,79.98,2025-08-21 16:13:56,Card,Phoenix
+TXN10308,CUST1040,Alice Cooper,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2026-04-17 06:01:14,Cash on Delivery,San Diego
+TXN10309,CUST1062,Customer Ref 62,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2026-02-05 17:19:54,Card,Los Angeles
+TXN10310,CUST1129,Customer Ref 129,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-06-29 22:59:06,Net Banking,New York
+TXN10311,CUST1055,Customer Ref 55,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2025-10-17 01:02:21,Net Banking,New York
+TXN10312,CUST1030,Avery Wright,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2026-02-14 08:47:42,Wallet,San Antonio
+TXN10313,CUST1044,Customer Ref 44,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-03-15 14:17:53,Card,Dallas
+TXN10314,CUST1037,John Doe,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,1,24.99,24.99,2026-05-28 19:39:20,Card,Dallas
+TXN10315,CUST1113,Customer Ref 113,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2026-07-18 22:45:23,UPI,Philadelphia
+TXN10316,CUST1120,Customer Ref 120,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2025-07-29 14:53:33,UPI,San Antonio
+TXN10317,CUST1130,Customer Ref 130,PROD5004,Sleeping Bag,Sports & Outdoors,3,39.99,119.97,2025-10-01 03:55:48,Wallet,San Antonio
+TXN10318,CUST1126,Customer Ref 126,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2026-01-25 03:12:07,UPI,Philadelphia
+TXN10319,CUST1026,Elizabeth Hall,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2026-05-07 16:24:55,Net Banking,Philadelphia
+TXN10320,CUST1007,James Miller,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-01-21 05:25:19,Cash on Delivery,San Diego
+TXN10321,CUST1088,Customer Ref 88,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2026-03-12 07:30:32,Cash on Delivery,Houston
+TXN10322,CUST1050,Customer Ref 50,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2025-12-23 11:38:15,Net Banking,San Antonio
+TXN10323,CUST1104,Customer Ref 104,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2025-08-19 10:58:11,Card,Los Angeles
+TXN10324,CUST1012,Mia Thomas,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2025-10-05 09:27:25,Card,San Antonio
+TXN10325,CUST1022,Abigail Rodriguez,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2025-11-11 20:41:33,UPI,San Diego
+TXN10326,CUST1037,John Doe,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2026-04-26 04:09:38,Cash on Delivery,Los Angeles
+TXN10327,CUST1028,Sofia Young,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2025-11-20 13:50:37,Net Banking,San Antonio
+TXN10328,CUST1076,Customer Ref 76,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2025-08-24 18:21:18,Net Banking,Dallas
+TXN10329,CUST1117,Customer Ref 117,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2026-04-27 02:43:35,Cash on Delivery,San Antonio
+TXN10330,CUST1129,Customer Ref 129,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2025-12-20 12:25:35,Wallet,Los Angeles
+TXN10331,CUST1149,Customer Ref 149,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2025-12-03 17:47:55,Cash on Delivery,Philadelphia
+TXN10332,CUST1059,Customer Ref 59,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-11-27 04:59:06,Wallet,Chicago
+TXN10333,CUST1062,Customer Ref 62,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2026-02-19 22:00:00,Net Banking,Los Angeles
+TXN10334,CUST1080,Customer Ref 80,PROD3002,Air Fryer,Home & Kitchen,1,120.0,120.0,2025-10-21 17:40:06,UPI,
+TXN10335,CUST1013,Alexander Jackson,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2025-11-01 19:36:37,Wallet,Los Angeles
+TXN10336,CUST1133,Customer Ref 133,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-07-21 19:38:23,Wallet,Houston
+TXN10337,CUST1024,Emily Lee,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2025-10-12 20:08:20,Net Banking,Los Angeles
+TXN10338,CUST1033,Jackson Scott,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2026-01-17 18:47:55,Wallet,San Jose
+TXN10339,CUST1116,Customer Ref 116,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-12-27 17:27:20,Card,Los Angeles
+TXN10340,CUST1036,Scarlett Baker,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2025-11-01 22:08:39,Cash on Delivery,San Antonio
+TXN10341,CUST1007,James Miller,PROD3005,Chef Knife Set,Home & Kitchen,1,135.0,135.0,2025-09-29 04:14:29,Wallet,Chicago
+TXN10342,CUST1146,Customer Ref 146,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2025-09-11 00:07:20,Card,San Diego
+TXN10343,CUST1011,Lucas Anderson,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2026-03-02 18:04:20,Cash on Delivery,New York
+TXN10344,CUST1071,Customer Ref 71,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2025-11-22 04:34:32,UPI,New York
+TXN10345,CUST1129,Customer Ref 129,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2025-12-29 14:40:30,Cash on Delivery,San Jose
+TXN10346,CUST1026,Elizabeth Hall,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2025-08-03 02:11:36,UPI,New York
+TXN10347,CUST1088,Customer Ref 88,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2026-04-27 23:43:00,Card,Dallas
+TXN10348,CUST1004,Olivia Johnson,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2025-09-14 12:17:13,Wallet,Dallas
+TXN10349,CUST1133,Customer Ref 133,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-05-10 08:30:04,Cash on Delivery,Los Angeles
+TXN10350,CUST1121,Customer Ref 121,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2025-09-02 23:03:32,UPI,Los Angeles
+TXN10351,CUST1082,Customer Ref 82,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-03-09 08:42:34,Card,San Antonio
+TXN10352,CUST1020,Evelyn Robinson,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2026-06-01 01:02:16,Wallet,Philadelphia
+TXN10353,CUST1129,Customer Ref 129,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2025-08-25 18:53:22,Cash on Delivery,Houston
+TXN10354,CUST1049,Customer Ref 49,PROD3003,Blender,Home & Kitchen,2,49.99,99.98,2025-08-20 08:54:00,Net Banking,Philadelphia
+TXN10355,CUST1089,Customer Ref 89,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2025-10-11 02:41:10,Net Banking,Phoenix
+TXN10356,CUST1073,Customer Ref 73,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2026-05-10 13:41:08,Wallet,Chicago
+TXN10357,CUST1136,Customer Ref 136,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2026-04-17 21:15:21,Net Banking,Los Angeles
+TXN10358,CUST1079,Customer Ref 79,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-07-24 02:15:59,Cash on Delivery,New York
+TXN10359,CUST1057,Customer Ref 57,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2026-02-22 07:21:56,Net Banking,Chicago
+TXN10360,CUST1099,Customer Ref 99,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2026-02-01 11:46:31,Net Banking,New York
+TXN10361,CUST1123,Customer Ref 123,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2026-05-07 19:31:14,Cash on Delivery,San Diego
+TXN10362,CUST1060,Customer Ref 60,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-04-04 23:05:26,Net Banking,San Jose
+TXN10363,CUST1110,Customer Ref 110,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-04-07 09:56:35,Net Banking,San Jose
+TXN10364,CUST1087,Customer Ref 87,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-02-22 07:34:15,Cash on Delivery,Los Angeles
+TXN10365,CUST1119,Customer Ref 119,PROD2005,Cotton T-Shirt,Fashion,3,19.99,59.97,2025-11-22 18:43:11,Cash on Delivery,Dallas
+TXN10366,CUST1140,Customer Ref 140,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2026-07-04 04:18:39,Net Banking,Philadelphia
+TXN10367,CUST1008,Isabella Wilson,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2025-12-01 08:41:19,UPI,San Antonio
+TXN10368,CUST1096,Customer Ref 96,PROD1001,Wireless Mouse,Electronics,2,25.0,50.0,2025-08-06 09:38:16,Wallet,San Jose
+TXN10369,CUST1115,Customer Ref 115,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2025-10-24 23:43:02,UPI,Dallas
+TXN10370,CUST1110,Customer Ref 110,PROD4001,Ergonomic Desk Chair,Office Supplies,2,189.99,379.98,2026-04-30 17:06:57,Card,New York
+TXN10371,CUST1003,Noah Smith,PROD5001,Yoga Mat,Sports & Outdoors,3,29.99,89.97,2025-08-10 05:21:55,Cash on Delivery,Chicago
+TXN10372,CUST1004,Olivia Johnson,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2026-05-23 06:06:12,UPI,New York
+TXN10373,CUST1025,Samuel Walker,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2025-10-07 09:55:59,Net Banking,Phoenix
+TXN10374,CUST1014,Charlotte White,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2026-03-11 21:31:49,Wallet,Phoenix
+TXN10375,CUST1069,Customer Ref 69,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2026-06-23 09:04:33,UPI,Dallas
+TXN10376,CUST1058,Customer Ref 58,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-07-30 08:38:01,Net Banking,Houston
+TXN10377,CUST1145,Customer Ref 145,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2025-11-21 12:31:52,Card,Los Angeles
+TXN10378,CUST1009,Benjamin Moore,PROD3005,Chef Knife Set,Home & Kitchen,2,135.0,270.0,2025-08-18 00:50:40,Wallet,Houston
+TXN10379,CUST1045,Customer Ref 45,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2026-01-20 10:03:46,UPI,Philadelphia
+TXN10380,CUST1021,David Clark,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2026-06-27 17:02:53,Cash on Delivery,Phoenix
+TXN10381,CUST1089,Customer Ref 89,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2025-09-24 22:22:03,Net Banking,Philadelphia
+TXN10382,CUST1018,Harper Garcia,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2026-02-24 16:10:18,Wallet,Chicago
+TXN10383,CUST1057,Customer Ref 57,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2026-01-07 09:05:47,Card,San Diego
+TXN10384,CUST1084,Customer Ref 84,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-03-13 23:49:03,Cash on Delivery,Philadelphia
+TXN10385,CUST1010,Sophia Taylor,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-07-12 00:48:15,Net Banking,San Jose
+TXN10386,CUST1084,Customer Ref 84,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2025-08-26 14:21:59,UPI,San Diego
+TXN10387,CUST1091,Customer Ref 91,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2025-11-18 13:39:27,Wallet,San Antonio
+TXN10388,CUST1090,Customer Ref 90,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2026-02-02 02:28:40,Cash on Delivery,San Antonio
+TXN10389,CUST1055,Customer Ref 55,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2026-04-12 09:30:49,Net Banking,Chicago
+TXN10390,CUST1007,James Miller,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2026-02-16 11:50:54,Net Banking,Houston
+TXN10391,CUST1048,Customer Ref 48,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2026-07-11 21:01:03,Wallet,Dallas
+TXN10392,CUST1070,Customer Ref 70,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2025-10-10 22:41:11,Card,San Jose
+TXN10393,CUST1064,Customer Ref 64,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-01-08 23:19:13,Wallet,Phoenix
+TXN10394,CUST1105,Customer Ref 105,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2025-07-28 08:49:21,UPI,Philadelphia
+TXN10395,CUST1149,Customer Ref 149,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2026-02-15 16:22:23,UPI,Los Angeles
+TXN10396,CUST1100,Customer Ref 100,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-01-20 06:50:00,Card,San Diego
+TXN10397,CUST1112,Customer Ref 112,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2026-04-26 22:52:20,Wallet,Houston
+TXN10398,CUST1011,Lucas Anderson,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2026-02-22 13:36:50,Card,Philadelphia
+TXN10399,CUST1071,Customer Ref 71,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-01-22 08:27:06,Net Banking,Phoenix
+TXN10400,CUST1091,Customer Ref 91,PROD4005,Monitor Stand,Office Supplies,2,34.99,69.98,2026-01-09 11:22:20,Net Banking,Phoenix
+TXN10401,CUST1109,Customer Ref 109,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2026-02-10 01:52:19,Cash on Delivery,San Diego
+TXN10402,CUST1065,Customer Ref 65,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2025-09-04 09:36:09,,Chicago
+TXN10403,CUST1116,Customer Ref 116,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2026-02-21 12:04:01,UPI,San Diego
+TXN10404,CUST1063,Customer Ref 63,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-09-27 02:50:07,Wallet,Phoenix
+TXN10405,CUST1083,Customer Ref 83,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2026-05-09 04:39:30,Cash on Delivery,San Jose
+TXN10406,CUST1053,Customer Ref 53,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2026-06-14 17:58:34,Cash on Delivery,Houston
+TXN10407,CUST1128,Customer Ref 128,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2025-10-16 15:38:01,UPI,Houston
+TXN10408,CUST1026,Elizabeth Hall,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-07-27 17:09:23,Wallet,Philadelphia
+TXN10409,CUST1134,Customer Ref 134,PROD4004,Gel Pen Pack (10 colors),Office Supplies,4,12.0,48.0,2025-10-27 17:00:11,Cash on Delivery,San Jose
+TXN10410,CUST1140,Customer Ref 140,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2026-06-20 23:03:44,UPI,Philadelphia
+TXN10411,CUST1119,Customer Ref 119,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2025-08-23 03:14:12,Net Banking,San Diego
+TXN10412,CUST1046,Customer Ref 46,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-07-25 23:38:45,Net Banking,Dallas
+TXN10413,CUST1088,Customer Ref 88,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-01-08 04:16:41,Cash on Delivery,Phoenix
+TXN10414,CUST1127,Customer Ref 127,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-04-09 19:47:38,UPI,San Antonio
+TXN10415,CUST1044,Customer Ref 44,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-05-20 03:35:03,Card,San Antonio
+TXN10416,CUST1139,Customer Ref 139,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2026-02-24 06:48:00,UPI,Philadelphia
+TXN10417,CUST1135,Customer Ref 135,PROD1002,Bluetooth Speaker,Electronics,3,59.99,179.97,2026-02-11 14:21:13,Card,Philadelphia
+TXN10418,CUST1029,Logan King,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-11-04 12:45:37,Cash on Delivery,San Antonio
+TXN10419,CUST1084,Customer Ref 84,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2025-09-03 13:53:17,Cash on Delivery,Los Angeles
+TXN10420,CUST1107,Customer Ref 107,PROD3002,Air Fryer,Home & Kitchen,4,120.0,480.0,2026-07-07 10:58:55,UPI,Dallas
+TXN10421,CUST1096,Customer Ref 96,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2025-11-30 18:11:27,Cash on Delivery,San Diego
+TXN10422,CUST1058,Customer Ref 58,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2026-04-19 19:42:22,Wallet,San Antonio
+TXN10423,CUST1005,William Brown,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-01-01 22:33:16,Wallet,Houston
+TXN10424,CUST1102,Customer Ref 102,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-09-11 22:34:37,UPI,Dallas
+TXN10425,CUST1092,Customer Ref 92,PROD2001,Leather Wallet,Fashion,2,39.99,79.98,2026-02-14 16:30:25,UPI,San Jose
+TXN10426,CUST1004,Olivia Johnson,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2026-02-28 12:21:05,Card,Dallas
+TXN10427,CUST1041,Customer Ref 41,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2025-10-17 05:23:56,Wallet,San Antonio
+TXN10428,CUST1012,Mia Thomas,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-07-01 21:16:11,UPI,Los Angeles
+TXN10429,CUST1087,Customer Ref 87,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2026-01-03 18:31:24,Cash on Delivery,Phoenix
+TXN10430,CUST1069,Customer Ref 69,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-02-03 14:14:11,Net Banking,Chicago
+TXN10431,CUST1112,Customer Ref 112,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2025-10-10 11:50:01,Card,Los Angeles
+TXN10432,CUST1011,Lucas Anderson,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2026-01-21 23:21:47,UPI,Houston
+TXN10433,CUST1015,Daniel Harris,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2025-12-27 00:28:09,UPI,San Antonio
+TXN10434,CUST1117,Customer Ref 117,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2025-08-29 21:24:28,Net Banking,San Diego
+TXN10435,CUST1063,Customer Ref 63,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2025-11-09 21:46:01,UPI,San Antonio
+TXN10436,CUST1106,Customer Ref 106,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2025-11-28 19:21:07,UPI,San Antonio
+TXN10437,CUST1030,Avery Wright,PROD2004,Classic Sunglasses,Fashion,1,45.0,45.0,2025-08-08 10:18:59,Wallet,San Diego
+TXN10438,CUST1015,Daniel Harris,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2026-02-02 02:55:20,Card,Chicago
+TXN10439,CUST1140,Customer Ref 140,PROD4004,Gel Pen Pack (10 colors),Office Supplies,3,12.0,36.0,2026-01-05 21:16:38,UPI,Los Angeles
+TXN10440,CUST1134,Customer Ref 134,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-10-24 14:00:05,Card,Los Angeles
+TXN10441,CUST1089,Customer Ref 89,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2025-09-16 03:15:37,UPI,New York
+TXN10442,CUST1046,Customer Ref 46,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-05-23 11:44:41,UPI,Los Angeles
+TXN10443,CUST1077,Customer Ref 77,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2025-09-27 16:43:08,UPI,New York
+TXN10444,CUST1017,Henry Thompson,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2025-11-14 15:20:08,Cash on Delivery,Houston
+TXN10445,CUST1143,Customer Ref 143,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2026-05-27 00:58:18,Card,Houston
+TXN10446,CUST1003,Noah Smith,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-10-04 11:27:39,UPI,Philadelphia
+TXN10447,CUST1054,Customer Ref 54,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-01-02 19:30:43,Net Banking,Chicago
+TXN10448,CUST1133,Customer Ref 133,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-09-25 16:37:27,Wallet,Los Angeles
+TXN10449,CUST1091,Customer Ref 91,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2026-04-03 01:42:23,Card,San Diego
+TXN10450,CUST1005,William Brown,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2025-10-20 08:04:01,Card,Chicago
+TXN10451,CUST1121,Customer Ref 121,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2026-01-06 04:05:14,Net Banking,Phoenix
+TXN10452,CUST1003,Noah Smith,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2025-12-22 23:03:52,Net Banking,Chicago
+TXN10453,CUST1078,Customer Ref 78,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-10-25 14:43:00,Card,Dallas
+TXN10454,CUST1119,Customer Ref 119,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-01-03 15:11:53,UPI,Los Angeles
+TXN10455,CUST1143,Customer Ref 143,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2025-11-09 08:11:16,Card,San Diego
+TXN10456,CUST1040,Alice Cooper,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-01-11 23:51:34,Wallet,Los Angeles
+TXN10457,CUST1016,Amelia Martin,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2025-12-31 02:45:35,Net Banking,Dallas
+TXN10458,CUST1055,Customer Ref 55,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2026-01-11 10:06:44,UPI,Los Angeles
+TXN10459,CUST1131,Customer Ref 131,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-03-02 13:10:24,Card,Dallas
+TXN10460,CUST1071,Customer Ref 71,PROD3005,Chef Knife Set,Home & Kitchen,3,135.0,405.0,2025-12-03 01:50:27,UPI,Phoenix
+TXN10461,CUST1061,Customer Ref 61,PROD5001,Yoga Mat,Sports & Outdoors,3,29.99,89.97,2026-01-25 07:14:27,Card,Houston
+TXN10462,CUST1114,Customer Ref 114,PROD4005,Monitor Stand,Office Supplies,2,34.99,69.98,2025-07-25 19:52:01,Net Banking,Los Angeles
+TXN10463,CUST1100,Customer Ref 100,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2026-03-08 19:12:44,UPI,New York
+TXN10464,CUST1091,Customer Ref 91,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-01-24 16:45:08,Cash on Delivery,Dallas
+TXN10465,CUST1021,David Clark,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2026-02-20 03:09:23,Wallet,Dallas
+TXN10466,CUST1018,Harper Garcia,PROD3003,Blender,Home & Kitchen,2,49.99,99.98,2025-11-25 09:56:30,Net Banking,Philadelphia
+TXN10467,CUST1032,Ella Hill,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2025-08-21 05:46:50,Wallet,Los Angeles
+TXN10468,CUST1011,Lucas Anderson,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2026-05-24 06:41:39,Wallet,Phoenix
+TXN10469,CUST1033,Jackson Scott,PROD4004,Gel Pen Pack (10 colors),Office Supplies,3,12.0,36.0,2025-11-12 04:40:36,Wallet,Los Angeles
+TXN10470,CUST1060,Customer Ref 60,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-09-29 02:01:07,Net Banking,Dallas
+TXN10471,CUST1050,Customer Ref 50,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-01-31 13:53:26,Wallet,San Jose
+TXN10472,CUST1082,Customer Ref 82,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2025-08-27 05:45:26,UPI,San Diego
+TXN10473,CUST1145,Customer Ref 145,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2026-03-25 08:26:29,Card,Phoenix
+TXN10474,CUST1044,Customer Ref 44,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2026-01-18 08:56:29,Net Banking,San Jose
+TXN10475,CUST1023,Oliver Lewis,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-12-02 20:11:54,Cash on Delivery,Los Angeles
+TXN10476,CUST1138,Customer Ref 138,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-01-31 13:28:54,Cash on Delivery,Houston
+TXN10477,CUST1101,Customer Ref 101,PROD4005,Monitor Stand,Office Supplies,2,34.99,69.98,2025-10-19 03:54:24,Net Banking,Los Angeles
+TXN10478,CUST1094,Customer Ref 94,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2025-08-28 13:40:34,UPI,Houston
+TXN10479,CUST1012,Mia Thomas,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2026-06-04 15:56:30,Cash on Delivery,Phoenix
+TXN10480,CUST1058,Customer Ref 58,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2025-11-24 11:13:06,Wallet,Houston
+TXN10481,CUST1108,Customer Ref 108,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2025-12-09 11:39:48,Wallet,San Antonio
+TXN10482,CUST1119,Customer Ref 119,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-03-04 12:21:25,Net Banking,Chicago
+TXN10483,CUST1067,Customer Ref 67,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2026-06-16 02:45:51,Net Banking,San Diego
+TXN10484,CUST1019,Joseph Martinez,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,3,45.0,135.0,2026-06-20 21:30:21,UPI,Houston
+TXN10485,CUST1006,Ava Davis,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2026-07-11 15:38:01,Cash on Delivery,Los Angeles
+TXN10486,CUST1058,Customer Ref 58,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2025-11-03 19:12:13,Net Banking,San Jose
+TXN10487,CUST1120,Customer Ref 120,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2025-11-05 12:59:29,UPI,San Diego
+TXN10488,CUST1086,Customer Ref 86,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2025-09-20 13:17:19,Card,Philadelphia
+TXN10489,CUST1029,Logan King,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2026-01-24 23:37:08,Net Banking,New York
+TXN10490,CUST1129,Customer Ref 129,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2025-12-12 06:59:33,Wallet,New York
+TXN10491,CUST1122,Customer Ref 122,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-10-14 16:54:29,Net Banking,New York
+TXN10492,CUST1101,Customer Ref 101,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2025-09-04 23:39:05,UPI,Houston
+TXN10493,CUST1104,Customer Ref 104,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2025-12-05 06:05:03,UPI,Dallas
+TXN10494,CUST1094,Customer Ref 94,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2026-02-23 18:25:49,Cash on Delivery,Philadelphia
+TXN10495,CUST1101,Customer Ref 101,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-11-02 06:33:14,Card,San Diego
+TXN10496,CUST1108,Customer Ref 108,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-11-17 23:37:19,Net Banking,Houston
+TXN10497,CUST1027,Sebastian Allen,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2025-10-30 02:16:59,UPI,Dallas
+TXN10498,CUST1075,Customer Ref 75,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2025-09-05 22:08:08,Cash on Delivery,Philadelphia
+TXN10499,CUST1115,Customer Ref 115,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-02-28 10:12:03,Net Banking,Philadelphia
+TXN10500,CUST1133,Customer Ref 133,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2025-12-12 11:55:18,Net Banking,Los Angeles
+TXN10501,CUST1132,Customer Ref 132,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-06-29 15:10:33,UPI,Philadelphia
+TXN10502,CUST1099,Customer Ref 99,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2025-10-05 20:21:50,Cash on Delivery,San Diego
+TXN10503,CUST1063,Customer Ref 63,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2025-12-05 13:46:58,Cash on Delivery,Chicago
+TXN10504,CUST1035,Levi Adams,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2025-08-30 22:04:32,Wallet,Dallas
+TXN10505,CUST1078,Customer Ref 78,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-05-16 08:15:03,UPI,Houston
+TXN10506,CUST1058,Customer Ref 58,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,4,45.0,180.0,2025-11-25 22:49:25,UPI,San Jose
+TXN10507,CUST1020,Evelyn Robinson,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2026-01-12 15:02:32,Cash on Delivery,New York
+TXN10508,CUST1134,Customer Ref 134,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2025-09-11 03:33:36,UPI,Dallas
+TXN10509,CUST1072,Customer Ref 72,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2025-10-06 23:24:55,Wallet,Chicago
+TXN10510,CUST1125,Customer Ref 125,PROD3005,Chef Knife Set,Home & Kitchen,1,135.0,135.0,2026-06-27 15:16:54,Wallet,Dallas
+TXN10511,CUST1115,Customer Ref 115,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-11-13 21:34:02,Cash on Delivery,San Antonio
+TXN10512,CUST1131,Customer Ref 131,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2026-05-20 06:50:32,UPI,San Antonio
+TXN10513,CUST1030,Avery Wright,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2026-02-21 04:10:13,Cash on Delivery,Houston
+TXN10514,CUST1095,Customer Ref 95,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2025-08-07 22:35:20,Card,Phoenix
+TXN10515,CUST1120,Customer Ref 120,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2025-10-07 16:43:00,Cash on Delivery,Los Angeles
+TXN10516,CUST1143,Customer Ref 143,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2026-03-18 02:57:06,UPI,Los Angeles
+TXN10517,CUST1038,Jane Smith,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2025-07-23 20:03:12,Net Banking,New York
+TXN10518,CUST1094,Customer Ref 94,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-05-18 11:34:31,Card,Dallas
+TXN10519,CUST1005,William Brown,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2026-03-07 20:01:44,Net Banking,New York
+TXN10520,CUST1133,Customer Ref 133,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-04-07 16:13:13,Cash on Delivery,San Diego
+TXN10521,CUST1046,Customer Ref 46,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-03-13 23:01:22,Card,Phoenix
+TXN10522,CUST1024,Emily Lee,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-11-24 16:07:21,Cash on Delivery,New York
+TXN10523,CUST1061,Customer Ref 61,PROD2001,Leather Wallet,Fashion,1,39.99,39.99,2026-01-14 15:45:55,Net Banking,Philadelphia
+TXN10524,CUST1035,Levi Adams,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-01-08 09:00:45,Net Banking,Chicago
+TXN10525,CUST1020,Evelyn Robinson,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2026-05-26 21:14:54,Cash on Delivery,Houston
+TXN10526,CUST1037,John Doe,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2026-02-03 01:13:25,Net Banking,Los Angeles
+TXN10527,CUST1107,Customer Ref 107,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2025-10-07 09:58:01,Net Banking,Los Angeles
+TXN10528,CUST1001,Liam Neeson,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2025-12-23 22:28:52,Wallet,Dallas
+TXN10529,CUST1082,Customer Ref 82,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2026-04-27 02:59:27,UPI,Los Angeles
+TXN10530,CUST1086,Customer Ref 86,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-03-24 04:17:21,Card,Dallas
+TXN10531,CUST1113,Customer Ref 113,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2026-02-15 11:47:37,Net Banking,Phoenix
+TXN10532,CUST1065,Customer Ref 65,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-11-20 15:12:24,Card,Philadelphia
+TXN10533,CUST1006,Ava Davis,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2025-07-27 12:52:34,Net Banking,San Jose
+TXN10534,CUST1092,Customer Ref 92,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2025-10-05 04:17:11,Net Banking,Phoenix
+TXN10535,CUST1080,Customer Ref 80,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2025-12-10 05:25:37,Card,Los Angeles
+TXN10536,CUST1042,Customer Ref 42,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2026-04-24 21:16:47,UPI,San Diego
+TXN10537,CUST1029,Logan King,PROD2005,Cotton T-Shirt,Fashion,3,19.99,59.97,2025-11-17 21:46:59,Card,Los Angeles
+TXN10538,CUST1050,Customer Ref 50,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2026-06-14 14:46:44,Net Banking,New York
+TXN10539,CUST1107,Customer Ref 107,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2025-11-01 03:05:38,UPI,Chicago
+TXN10540,CUST1008,Isabella Wilson,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2026-04-10 17:02:39,Wallet,San Jose
+TXN10541,CUST1051,Customer Ref 51,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2026-04-01 14:13:27,Net Banking,New York
+TXN10542,CUST1071,Customer Ref 71,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-06-24 15:54:09,Card,San Jose
+TXN10543,CUST1043,Customer Ref 43,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2026-02-21 15:50:55,Cash on Delivery,San Jose
+TXN10544,CUST1106,Customer Ref 106,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-06-12 17:12:21,Cash on Delivery,Chicago
+TXN10545,CUST1013,Alexander Jackson,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,3,45.0,135.0,2025-12-23 15:21:45,Card,San Jose
+TXN10546,CUST1009,Benjamin Moore,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2025-10-16 04:20:07,Net Banking,New York
+TXN10547,CUST1034,Madison Green,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-06-15 19:05:10,Wallet,Los Angeles
+TXN10548,CUST1128,Customer Ref 128,PROD2001,Leather Wallet,Fashion,1,39.99,39.99,2025-09-21 01:22:24,Wallet,San Diego
+TXN10549,CUST1003,Noah Smith,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-01-20 19:14:18,UPI,Philadelphia
+TXN10550,CUST1080,Customer Ref 80,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2025-11-09 03:12:32,UPI,Houston
+TXN10551,CUST1139,Customer Ref 139,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2026-05-31 02:14:47,UPI,New York
+TXN10552,CUST1134,Customer Ref 134,PROD3005,Chef Knife Set,Home & Kitchen,2,135.0,270.0,2025-12-28 08:57:51,Card,San Jose
+TXN10553,CUST1116,Customer Ref 116,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2025-12-01 20:48:38,UPI,Dallas
+TXN10554,CUST1057,Customer Ref 57,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2026-07-11 19:19:08,Card,San Antonio
+TXN10555,CUST1005,William Brown,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-11-26 11:49:01,Net Banking,Houston
+TXN10556,CUST1129,Customer Ref 129,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2026-03-28 04:53:35,Net Banking,Dallas
+TXN10557,CUST1002,Emma Watson,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2026-03-10 23:08:13,Cash on Delivery,San Antonio
+TXN10558,CUST1081,Customer Ref 81,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2025-07-29 23:43:46,Card,Dallas
+TXN10559,CUST1024,Emily Lee,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2026-05-21 19:56:40,Cash on Delivery,San Diego
+TXN10560,CUST1136,Customer Ref 136,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2025-10-20 06:52:10,Net Banking,New York
+TXN10561,CUST1006,Ava Davis,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2025-08-02 18:11:08,Cash on Delivery,Los Angeles
+TXN10562,CUST1148,Customer Ref 148,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2025-10-13 13:07:24,Cash on Delivery,San Antonio
+TXN10563,CUST1067,Customer Ref 67,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-11-28 03:24:46,Wallet,San Antonio
+TXN10564,CUST1026,Elizabeth Hall,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-09-01 00:49:17,Card,San Diego
+TXN10565,CUST1115,Customer Ref 115,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-03-06 12:03:44,Wallet,New York
+TXN10566,CUST1037,John Doe,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-04-21 10:16:39,Cash on Delivery,Phoenix
+TXN10567,CUST1002,Emma Watson,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2025-10-12 16:33:57,Wallet,Los Angeles
+TXN10568,CUST1038,Jane Smith,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-05-02 10:37:57,Card,San Jose
+TXN10569,CUST1076,Customer Ref 76,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-04-05 05:54:34,Cash on Delivery,Phoenix
+TXN10570,CUST1127,Customer Ref 127,PROD3002,Air Fryer,Home & Kitchen,4,120.0,480.0,2026-07-10 03:49:14,Wallet,Philadelphia
+TXN10571,CUST1057,Customer Ref 57,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2025-08-02 06:36:12,Net Banking,Philadelphia
+TXN10572,CUST1071,Customer Ref 71,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2026-06-18 21:32:55,Net Banking,Philadelphia
+TXN10573,CUST1140,Customer Ref 140,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-03-07 19:16:53,UPI,San Diego
+TXN10574,CUST1006,Ava Davis,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2025-12-13 18:12:01,Net Banking,San Diego
+TXN10575,CUST1041,Customer Ref 41,PROD3002,Air Fryer,Home & Kitchen,1,120.0,120.0,2026-02-07 21:46:29,Wallet,Phoenix
+TXN10576,CUST1059,Customer Ref 59,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2025-07-21 22:01:18,Wallet,New York
+TXN10577,CUST1032,Ella Hill,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2026-01-06 02:17:23,Net Banking,Dallas
+TXN10578,CUST1059,Customer Ref 59,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-06-28 17:54:03,Net Banking,Chicago
+TXN10579,CUST1047,Customer Ref 47,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2026-01-19 05:55:16,Card,Dallas
+TXN10580,CUST1109,Customer Ref 109,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2025-11-18 19:11:13,Cash on Delivery,Dallas
+TXN10581,CUST1120,Customer Ref 120,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2026-06-06 23:32:47,Net Banking,Los Angeles
+TXN10582,CUST1107,Customer Ref 107,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-10-06 06:56:56,UPI,Phoenix
+TXN10583,CUST1078,Customer Ref 78,PROD1002,Bluetooth Speaker,Electronics,3,59.99,179.97,2026-01-04 17:11:47,UPI,San Jose
+TXN10584,CUST1117,Customer Ref 117,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2025-08-24 11:37:16,UPI,Phoenix
+TXN10585,CUST1096,Customer Ref 96,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2026-02-05 17:08:29,Net Banking,Chicago
+TXN10586,CUST1102,Customer Ref 102,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2025-08-09 11:43:08,Wallet,San Diego
+TXN10587,CUST1126,Customer Ref 126,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2026-03-15 15:13:01,Cash on Delivery,San Antonio
+TXN10588,CUST1048,Customer Ref 48,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2026-05-18 16:34:37,Card,New York
+TXN10589,CUST1027,Sebastian Allen,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-03-28 20:36:57,Card,San Antonio
+TXN10590,CUST1011,Lucas Anderson,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-08-16 18:04:01,UPI,Houston
+TXN10591,CUST1149,Customer Ref 149,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2025-07-20 02:17:31,Wallet,Dallas
+TXN10592,CUST1093,Customer Ref 93,PROD3002,Air Fryer,Home & Kitchen,4,120.0,480.0,2026-05-02 20:08:47,Wallet,Dallas
+TXN10593,CUST1083,Customer Ref 83,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2026-07-14 13:17:35,UPI,Philadelphia
+TXN10594,CUST1075,Customer Ref 75,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-05-12 01:13:15,Card,Chicago
+TXN10595,CUST1089,Customer Ref 89,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-08-10 09:14:20,Cash on Delivery,San Antonio
+TXN10596,CUST1137,Customer Ref 137,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2025-11-28 05:36:36,Net Banking,Houston
+TXN10597,CUST1034,Madison Green,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-05-28 02:31:25,Wallet,Houston
+TXN10598,CUST1082,Customer Ref 82,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2026-07-08 09:27:58,Wallet,Phoenix
+TXN10599,CUST1146,Customer Ref 146,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2025-08-10 16:47:59,Cash on Delivery,San Diego
+TXN10600,CUST1016,Amelia Martin,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2025-09-08 03:33:31,Card,Houston
+TXN10601,CUST1024,Emily Lee,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2026-03-02 14:21:58,Card,New York
+TXN10602,CUST1088,Customer Ref 88,PROD4004,Gel Pen Pack (10 colors),Office Supplies,4,12.0,48.0,2025-09-30 07:58:20,Net Banking,Dallas
+TXN10603,CUST1030,Avery Wright,PROD4005,Monitor Stand,Office Supplies,3,34.99,104.97,2026-03-04 15:32:31,Net Banking,Philadelphia
+TXN10604,CUST1023,Oliver Lewis,PROD1001,Wireless Mouse,Electronics,2,25.0,50.0,2025-12-31 06:55:31,UPI,Philadelphia
+TXN10605,CUST1009,Benjamin Moore,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2025-12-11 23:21:22,UPI,Philadelphia
+TXN10606,CUST1123,Customer Ref 123,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-07-20 14:21:29,Wallet,Houston
+TXN10607,CUST1057,Customer Ref 57,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2026-03-01 01:14:40,Wallet,New York
+TXN10608,CUST1037,John Doe,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2025-10-09 05:09:59,Net Banking,San Jose
+TXN10609,CUST1032,Ella Hill,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2026-04-28 10:09:12,Net Banking,Phoenix
+TXN10610,CUST1069,Customer Ref 69,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2026-01-20 00:34:00,Net Banking,San Jose
+TXN10611,CUST1092,Customer Ref 92,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2026-02-21 09:33:32,Net Banking,Philadelphia
+TXN10612,CUST1037,John Doe,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2025-08-28 21:54:00,Cash on Delivery,San Antonio
+TXN10613,CUST1045,Customer Ref 45,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2025-08-15 10:42:03,Card,Phoenix
+TXN10614,CUST1112,Customer Ref 112,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-11-12 04:12:18,Card,Dallas
+TXN10615,CUST1025,Samuel Walker,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-11-25 11:19:02,Net Banking,Chicago
+TXN10616,CUST1134,Customer Ref 134,PROD5001,Yoga Mat,Sports & Outdoors,3,29.99,89.97,2025-12-22 12:35:04,Wallet,Los Angeles
+TXN10617,CUST1058,Customer Ref 58,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-09-17 10:25:19,Net Banking,Chicago
+TXN10618,CUST1094,Customer Ref 94,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,4,45.0,180.0,2026-05-02 21:03:00,UPI,Philadelphia
+TXN10619,CUST1146,Customer Ref 146,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2025-09-25 20:18:11,UPI,Philadelphia
+TXN10620,CUST1029,Logan King,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2026-03-18 10:55:21,Card,Chicago
+TXN10621,CUST1148,Customer Ref 148,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-04-16 22:47:21,Net Banking,San Jose
+TXN10622,CUST1103,Customer Ref 103,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2025-10-05 17:31:45,Net Banking,San Antonio
+TXN10623,CUST1048,Customer Ref 48,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2026-07-14 09:51:50,UPI,Philadelphia
+TXN10624,CUST1111,Customer Ref 111,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-12-02 22:51:57,Wallet,Los Angeles
+TXN10625,CUST1122,Customer Ref 122,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2025-08-10 13:25:07,Card,San Diego
+TXN10626,CUST1126,Customer Ref 126,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2025-11-09 17:19:39,Net Banking,Houston
+TXN10627,CUST1005,William Brown,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2025-12-01 10:23:49,Wallet,San Jose
+TXN10628,CUST1128,Customer Ref 128,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2026-03-27 20:33:36,Wallet,Philadelphia
+TXN10629,CUST1116,Customer Ref 116,PROD1002,Bluetooth Speaker,Electronics,3,59.99,179.97,2025-09-11 17:28:57,UPI,Chicago
+TXN10630,CUST1140,Customer Ref 140,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2026-04-26 01:35:38,Card,Los Angeles
+TXN10631,CUST1052,Customer Ref 52,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2025-09-21 16:33:12,Card,Chicago
+TXN10632,CUST1095,Customer Ref 95,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2025-08-12 04:54:21,Cash on Delivery,Dallas
+TXN10633,CUST1122,Customer Ref 122,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2026-05-26 06:34:42,Cash on Delivery,Dallas
+TXN10634,CUST1077,Customer Ref 77,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2026-06-03 14:47:28,Card,Chicago
+TXN10635,CUST1016,Amelia Martin,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2025-11-07 21:30:20,Net Banking,Los Angeles
+TXN10636,CUST1047,Customer Ref 47,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-11-27 01:46:04,Wallet,Los Angeles
+TXN10637,CUST1101,Customer Ref 101,PROD2005,Cotton T-Shirt,Fashion,2,19.99,39.98,2026-01-16 12:26:31,Cash on Delivery,Philadelphia
+TXN10638,CUST1147,Customer Ref 147,PROD4005,Monitor Stand,Office Supplies,2,34.99,69.98,2026-03-03 18:32:38,Card,Houston
+TXN10639,CUST1033,Jackson Scott,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2026-05-26 07:00:57,Card,Houston
+TXN10640,CUST1029,Logan King,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2026-07-17 04:05:51,Net Banking,San Jose
+TXN10641,CUST1147,Customer Ref 147,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-07-08 19:07:24,Cash on Delivery,Philadelphia
+TXN10642,CUST1063,Customer Ref 63,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-03-19 03:13:50,Cash on Delivery,Philadelphia
+TXN10643,CUST1134,Customer Ref 134,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2025-12-17 23:45:20,Cash on Delivery,New York
+TXN10644,CUST1069,Customer Ref 69,PROD2003,Running Shoes,Fashion,2,65.0,130.0,2026-05-01 23:15:02,Card,San Jose
+TXN10645,CUST1011,Lucas Anderson,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2025-08-08 11:37:53,UPI,New York
+TXN10646,CUST1071,Customer Ref 71,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-10-06 03:12:08,Cash on Delivery,Dallas
+TXN10647,CUST1098,Customer Ref 98,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2025-10-10 18:27:11,UPI,San Jose
+TXN10648,CUST1093,Customer Ref 93,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2025-12-22 05:05:49,Card,Los Angeles
+TXN10649,CUST1097,Customer Ref 97,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2025-09-03 22:16:27,Wallet,Houston
+TXN10650,CUST1090,Customer Ref 90,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2026-01-24 00:57:58,Card,Phoenix
+TXN10651,CUST1076,Customer Ref 76,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-01-29 19:41:01,Card,Phoenix
+TXN10652,CUST1141,Customer Ref 141,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-08-31 22:10:17,Cash on Delivery,San Diego
+TXN10653,CUST1036,Scarlett Baker,PROD2004,Classic Sunglasses,Fashion,1,45.0,45.0,2026-06-20 16:50:10,Wallet,San Diego
+TXN10654,CUST1011,Lucas Anderson,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2026-04-06 23:54:39,Net Banking,Houston
+TXN10655,CUST1095,Customer Ref 95,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2026-06-16 06:22:39,Wallet,Philadelphia
+TXN10656,CUST1108,Customer Ref 108,PROD2001,Leather Wallet,Fashion,2,39.99,79.98,2025-08-07 01:45:25,Net Banking,San Diego
+TXN10657,CUST1021,David Clark,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2026-05-24 03:17:00,UPI,New York
+TXN10658,CUST1010,Sophia Taylor,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2025-08-25 03:06:25,Net Banking,Los Angeles
+TXN10659,CUST1071,Customer Ref 71,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2025-09-19 03:07:20,Net Banking,Chicago
+TXN10660,CUST1072,Customer Ref 72,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-12-02 06:53:37,UPI,San Jose
+TXN10661,CUST1032,Ella Hill,PROD4005,Monitor Stand,Office Supplies,4,34.99,139.96,2026-02-12 12:23:30,UPI,Philadelphia
+TXN10662,CUST1123,Customer Ref 123,PROD5001,Yoga Mat,Sports & Outdoors,3,29.99,89.97,2025-11-14 10:15:28,Card,New York
+TXN10663,CUST1091,Customer Ref 91,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2025-11-13 15:14:13,Card,San Jose
+TXN10664,CUST1090,Customer Ref 90,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2026-02-18 12:20:10,Cash on Delivery,Los Angeles
+TXN10665,CUST1032,Ella Hill,PROD2001,Leather Wallet,Fashion,1,39.99,39.99,2026-05-21 18:15:17,Wallet,Phoenix
+TXN10666,CUST1061,Customer Ref 61,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2026-07-06 22:02:23,Cash on Delivery,Phoenix
+TXN10667,CUST1130,Customer Ref 130,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2025-12-03 15:12:13,Wallet,San Antonio
+TXN10668,CUST1039,Bob Johnson,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2025-11-07 23:29:19,Net Banking,Chicago
+TXN10669,CUST1042,Customer Ref 42,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2025-08-05 20:44:03,Wallet,Los Angeles
+TXN10670,CUST1055,Customer Ref 55,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2026-02-04 07:12:20,Net Banking,San Antonio
+TXN10671,CUST1088,Customer Ref 88,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-05-09 14:55:38,Cash on Delivery,San Antonio
+TXN10672,CUST1021,David Clark,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2026-04-01 23:36:08,UPI,Phoenix
+TXN10673,CUST1096,Customer Ref 96,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2025-11-17 02:18:23,UPI,New York
+TXN10674,CUST1147,Customer Ref 147,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2026-03-31 00:00:31,Cash on Delivery,Phoenix
+TXN10675,CUST1024,Emily Lee,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2025-10-20 10:48:08,Card,San Diego
+TXN10676,CUST1061,Customer Ref 61,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2026-03-01 21:48:37,Cash on Delivery,New York
+TXN10677,CUST1107,Customer Ref 107,PROD3005,Chef Knife Set,Home & Kitchen,1,135.0,135.0,2026-05-20 16:51:55,Cash on Delivery,Los Angeles
+TXN10678,CUST1149,Customer Ref 149,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-01-27 16:25:40,Net Banking,Chicago
+TXN10679,CUST1032,Ella Hill,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2025-12-11 21:57:32,Cash on Delivery,
+TXN10680,CUST1114,Customer Ref 114,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-08-04 10:51:17,Card,New York
+TXN10681,CUST1098,Customer Ref 98,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2026-03-25 10:11:42,UPI,Los Angeles
+TXN10682,CUST1132,Customer Ref 132,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-03-28 21:20:14,Net Banking,San Jose
+TXN10683,CUST1065,Customer Ref 65,PROD3002,Air Fryer,Home & Kitchen,1,120.0,120.0,2026-05-07 03:48:28,UPI,Philadelphia
+TXN10684,CUST1042,Customer Ref 42,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2026-07-12 09:20:52,Wallet,Dallas
+TXN10685,CUST1060,Customer Ref 60,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2025-11-09 09:49:06,Cash on Delivery,San Jose
+TXN10686,CUST1123,Customer Ref 123,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2025-08-24 12:05:32,Net Banking,Philadelphia
+TXN10687,CUST1065,Customer Ref 65,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-02-07 12:19:09,Card,Houston
+TXN10688,CUST1086,Customer Ref 86,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2025-08-11 15:47:04,Card,Chicago
+TXN10689,CUST1054,Customer Ref 54,PROD2005,Cotton T-Shirt,Fashion,3,19.99,59.97,2025-10-18 22:38:32,UPI,San Diego
+TXN10690,CUST1126,Customer Ref 126,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2026-03-17 06:45:43,Card,San Antonio
+TXN10691,CUST1113,Customer Ref 113,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,3,45.0,135.0,2026-06-23 03:31:54,Card,San Jose
+TXN10692,CUST1133,Customer Ref 133,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,1,45.0,45.0,2025-08-18 12:47:24,UPI,Houston
+TXN10693,CUST1013,Alexander Jackson,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2025-10-07 03:21:04,UPI,Philadelphia
+TXN10694,CUST1060,Customer Ref 60,PROD1001,Wireless Mouse,Electronics,2,25.0,50.0,2025-08-08 04:21:09,Card,Dallas
+TXN10695,CUST1112,Customer Ref 112,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2026-01-24 20:46:09,Net Banking,Philadelphia
+TXN10696,CUST1039,Bob Johnson,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-03-22 02:36:29,Net Banking,Houston
+TXN10697,CUST1033,Jackson Scott,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2026-07-04 09:51:53,UPI,New York
+TXN10698,CUST1052,Customer Ref 52,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-01-30 00:20:54,Net Banking,San Diego
+TXN10699,CUST1083,Customer Ref 83,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-02-17 22:08:13,Net Banking,Phoenix
+TXN10700,CUST1142,Customer Ref 142,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2026-07-02 21:35:29,Net Banking,San Jose
+TXN10701,CUST1124,Customer Ref 124,PROD1005,Mechanical Keyboard,Electronics,2,89.99,179.98,2025-09-13 13:21:06,Cash on Delivery,Dallas
+TXN10702,CUST1115,Customer Ref 115,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2026-06-03 14:38:50,Wallet,Chicago
+TXN10703,CUST1133,Customer Ref 133,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2025-09-05 00:00:51,Cash on Delivery,Phoenix
+TXN10704,CUST1049,Customer Ref 49,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-03-16 08:49:03,Net Banking,Houston
+TXN10705,CUST1104,Customer Ref 104,PROD3005,Chef Knife Set,Home & Kitchen,2,135.0,270.0,2026-07-04 10:24:01,Cash on Delivery,Philadelphia
+TXN10706,CUST1072,Customer Ref 72,PROD5005,Hiking Backpack,Sports & Outdoors,1,75.0,75.0,2026-04-27 06:52:19,Card,Houston
+TXN10707,CUST1122,Customer Ref 122,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-06-23 01:32:07,Card,Phoenix
+TXN10708,CUST1093,Customer Ref 93,PROD3005,Chef Knife Set,Home & Kitchen,1,135.0,135.0,2026-02-27 02:25:51,Card,Houston
+TXN10709,CUST1085,Customer Ref 85,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-05-27 19:30:37,Cash on Delivery,Phoenix
+TXN10710,CUST1030,Avery Wright,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-05-25 14:29:13,Wallet,Dallas
+TXN10711,CUST1097,Customer Ref 97,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2026-04-02 09:03:51,Net Banking,Phoenix
+TXN10712,CUST1049,Customer Ref 49,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2026-06-11 21:23:07,UPI,Philadelphia
+TXN10713,CUST1081,Customer Ref 81,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2026-06-09 06:03:06,Cash on Delivery,San Jose
+TXN10714,CUST1028,Sofia Young,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2026-02-07 11:03:00,UPI,New York
+TXN10715,CUST1095,Customer Ref 95,PROD4004,Gel Pen Pack (10 colors),Office Supplies,4,12.0,48.0,2026-04-25 22:59:41,Cash on Delivery,Phoenix
+TXN10716,CUST1057,Customer Ref 57,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2025-09-14 23:39:06,UPI,Dallas
+TXN10717,CUST1039,Bob Johnson,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-02-06 21:11:00,Card,New York
+TXN10718,CUST1051,Customer Ref 51,PROD2004,Classic Sunglasses,Fashion,1,45.0,45.0,2026-04-07 23:43:30,Net Banking,Los Angeles
+TXN10719,CUST1144,Customer Ref 144,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-05-07 08:08:07,Cash on Delivery,Chicago
+TXN10720,CUST1074,Customer Ref 74,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-05-27 02:57:24,Net Banking,Chicago
+TXN10721,CUST1129,Customer Ref 129,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2026-01-03 13:02:10,Cash on Delivery,Los Angeles
+TXN10722,CUST1088,Customer Ref 88,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2025-08-18 12:03:54,Card,Chicago
+TXN10723,CUST1007,James Miller,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2025-08-25 13:28:08,Net Banking,Phoenix
+TXN10724,CUST1030,Avery Wright,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-12-13 11:24:15,Cash on Delivery,Houston
+TXN10725,CUST1112,Customer Ref 112,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2026-03-17 21:05:12,UPI,Los Angeles
+TXN10726,CUST1074,Customer Ref 74,PROD5005,Hiking Backpack,Sports & Outdoors,1,75.0,75.0,2025-11-03 05:50:54,Cash on Delivery,San Antonio
+TXN10727,CUST1059,Customer Ref 59,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2026-06-17 03:25:22,Card,New York
+TXN10728,CUST1120,Customer Ref 120,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2026-07-13 01:50:55,Cash on Delivery,San Antonio
+TXN10729,CUST1114,Customer Ref 114,PROD2001,Leather Wallet,Fashion,1,39.99,39.99,2026-06-23 12:27:46,UPI,Philadelphia
+TXN10730,CUST1114,Customer Ref 114,PROD1002,Bluetooth Speaker,Electronics,3,59.99,179.97,2026-07-03 10:53:36,Net Banking,San Jose
+TXN10731,CUST1106,Customer Ref 106,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2026-01-14 15:50:52,Cash on Delivery,Philadelphia
+TXN10732,CUST1110,Customer Ref 110,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-07-13 09:47:36,UPI,Phoenix
+TXN10733,CUST1061,Customer Ref 61,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2026-01-30 19:13:32,UPI,Philadelphia
+TXN10734,CUST1077,Customer Ref 77,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2025-09-14 22:30:28,UPI,Dallas
+TXN10735,CUST1023,Oliver Lewis,PROD1002,Bluetooth Speaker,Electronics,3,59.99,179.97,2026-01-08 03:31:37,Card,New York
+TXN10736,CUST1042,Customer Ref 42,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2026-04-03 10:45:11,Wallet,Chicago
+TXN10737,CUST1027,Sebastian Allen,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2025-10-03 14:57:29,Card,San Diego
+TXN10738,CUST1087,Customer Ref 87,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2026-02-11 10:38:55,Net Banking,Chicago
+TXN10739,CUST1144,Customer Ref 144,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2025-10-29 20:58:22,Wallet,Phoenix
+TXN10740,CUST1138,Customer Ref 138,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2025-11-24 11:29:36,Card,San Diego
+TXN10741,CUST1133,Customer Ref 133,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2026-03-26 03:58:23,UPI,Phoenix
+TXN10742,CUST1043,Customer Ref 43,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,3,24.99,74.97,2026-07-16 06:16:40,Cash on Delivery,San Antonio
+TXN10743,CUST1043,Customer Ref 43,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2025-10-23 12:16:07,Card,New York
+TXN10744,CUST1071,Customer Ref 71,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2025-10-17 22:33:27,Cash on Delivery,San Jose
+TXN10745,CUST1015,Daniel Harris,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-05-25 19:33:10,Net Banking,New York
+TXN10746,CUST1120,Customer Ref 120,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2025-09-07 18:11:36,Card,Dallas
+TXN10747,CUST1047,Customer Ref 47,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-11-11 04:21:04,Cash on Delivery,San Antonio
+TXN10748,CUST1003,Noah Smith,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2025-11-02 02:11:58,Net Banking,San Diego
+TXN10749,CUST1135,Customer Ref 135,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2026-06-07 01:21:44,Card,New York
+TXN10750,CUST1059,Customer Ref 59,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-01-07 10:47:47,Wallet,Houston
+TXN10751,CUST1017,Henry Thompson,PROD4003,Notebook Planner,Office Supplies,4,15.5,62.0,2025-11-20 22:05:52,Net Banking,Los Angeles
+TXN10752,CUST1026,Elizabeth Hall,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-03-31 08:56:48,Net Banking,Houston
+TXN10753,CUST1084,Customer Ref 84,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2026-04-18 12:41:30,Card,Phoenix
+TXN10754,CUST1036,Scarlett Baker,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2025-09-27 21:43:42,UPI,New York
+TXN10755,CUST1096,Customer Ref 96,PROD5001,Yoga Mat,Sports & Outdoors,4,29.99,119.96,2025-08-10 03:15:13,Cash on Delivery,Dallas
+TXN10756,CUST1015,Daniel Harris,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2026-04-08 01:14:14,,San Jose
+TXN10757,CUST1079,Customer Ref 79,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2026-02-07 10:05:30,Card,Los Angeles
+TXN10758,CUST1124,Customer Ref 124,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2025-09-22 11:45:32,Net Banking,Philadelphia
+TXN10759,CUST1014,Charlotte White,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-07-12 05:42:56,Net Banking,San Jose
+TXN10760,CUST1075,Customer Ref 75,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2026-05-26 20:24:36,Cash on Delivery,Chicago
+TXN10761,CUST1050,Customer Ref 50,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2026-05-14 20:10:44,UPI,Philadelphia
+TXN10762,CUST1035,Levi Adams,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2026-07-11 10:34:15,Net Banking,Los Angeles
+TXN10763,CUST1088,Customer Ref 88,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2025-12-13 19:50:42,Cash on Delivery,San Jose
+TXN10764,CUST1133,Customer Ref 133,PROD2005,Cotton T-Shirt,Fashion,1,19.99,19.99,2025-12-25 14:20:15,Wallet,Los Angeles
+TXN10765,CUST1061,Customer Ref 61,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2025-11-06 02:51:02,Wallet,San Jose
+TXN10766,CUST1112,Customer Ref 112,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2026-01-15 10:50:20,UPI,Los Angeles
+TXN10767,CUST1006,Ava Davis,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2026-04-24 09:20:22,Cash on Delivery,San Antonio
+TXN10768,CUST1098,Customer Ref 98,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2025-09-15 14:31:23,UPI,Dallas
+TXN10769,CUST1115,Customer Ref 115,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-10-12 13:09:13,UPI,New York
+TXN10770,CUST1145,Customer Ref 145,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2025-08-04 07:45:10,Card,Chicago
+TXN10771,CUST1107,Customer Ref 107,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2026-05-24 17:12:55,Wallet,San Jose
+TXN10772,CUST1052,Customer Ref 52,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2025-09-18 13:04:41,Wallet,San Diego
+TXN10773,CUST1145,Customer Ref 145,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-03-04 15:22:38,Net Banking,Chicago
+TXN10774,CUST1066,Customer Ref 66,PROD1003,Smart Watch,Electronics,2,199.99,399.98,2026-02-01 21:11:43,Cash on Delivery,Los Angeles
+TXN10775,CUST1068,Customer Ref 68,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-07-12 09:59:06,Wallet,Phoenix
+TXN10776,CUST1051,Customer Ref 51,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-03-05 20:13:43,Net Banking,New York
+TXN10777,CUST1052,Customer Ref 52,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2026-07-07 08:03:55,UPI,Los Angeles
+TXN10778,CUST1027,Sebastian Allen,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2025-10-13 20:37:24,Cash on Delivery,Philadelphia
+TXN10779,CUST1049,Customer Ref 49,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2026-04-13 04:51:35,Card,Dallas
+TXN10780,CUST1032,Ella Hill,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2025-08-10 13:52:01,UPI,San Diego
+TXN10781,CUST1012,Mia Thomas,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2025-10-27 07:42:42,Wallet,Chicago
+TXN10782,CUST1131,Customer Ref 131,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2025-07-30 04:31:17,Net Banking,Houston
+TXN10783,CUST1100,Customer Ref 100,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-04-30 16:39:41,Wallet,Los Angeles
+TXN10784,CUST1119,Customer Ref 119,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2025-10-04 05:28:04,Wallet,New York
+TXN10785,CUST1015,Daniel Harris,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2026-05-12 17:54:51,Card,Los Angeles
+TXN10786,CUST1014,Charlotte White,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2026-04-21 14:40:58,Card,San Diego
+TXN10787,CUST1048,Customer Ref 48,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2025-11-24 08:49:19,Net Banking,Dallas
+TXN10788,CUST1079,Customer Ref 79,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2026-03-16 20:40:23,Cash on Delivery,New York
+TXN10789,CUST1099,Customer Ref 99,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,4,45.0,180.0,2026-02-11 23:22:59,Wallet,Phoenix
+TXN10790,CUST1059,Customer Ref 59,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2026-04-14 12:48:38,Net Banking,San Antonio
+TXN10791,CUST1078,Customer Ref 78,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2025-12-30 14:36:21,Card,Houston
+TXN10792,CUST1119,Customer Ref 119,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-04-12 03:16:20,Card,Chicago
+TXN10793,CUST1078,Customer Ref 78,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2026-01-06 07:27:19,Cash on Delivery,Houston
+TXN10794,CUST1027,Sebastian Allen,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2025-08-11 03:54:52,Wallet,Phoenix
+TXN10795,CUST1059,Customer Ref 59,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-05-27 04:21:51,Card,Phoenix
+TXN10796,CUST1002,Emma Watson,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2025-10-20 21:45:07,Wallet,Chicago
+TXN10797,CUST1078,Customer Ref 78,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-10-21 05:26:33,Net Banking,Phoenix
+TXN10798,CUST1143,Customer Ref 143,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2025-11-30 00:49:29,Cash on Delivery,San Antonio
+TXN10799,CUST1029,Logan King,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-07-30 00:57:10,UPI,New York
+TXN10800,CUST1071,Customer Ref 71,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2026-03-08 23:40:17,Wallet,San Jose
+TXN10801,CUST1011,Lucas Anderson,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2026-05-17 05:40:48,Card,Houston
+TXN10802,CUST1082,Customer Ref 82,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2025-11-14 18:58:53,Cash on Delivery,Philadelphia
+TXN10803,CUST1059,Customer Ref 59,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2025-07-19 15:44:29,UPI,San Diego
+TXN10804,CUST1066,Customer Ref 66,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2025-09-29 04:30:23,Net Banking,Philadelphia
+TXN10805,CUST1072,Customer Ref 72,PROD2005,Cotton T-Shirt,Fashion,3,19.99,59.97,2025-09-21 16:25:33,UPI,San Antonio
+TXN10806,CUST1134,Customer Ref 134,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2025-08-10 13:16:51,Net Banking,San Diego
+TXN10807,CUST1003,Noah Smith,PROD5005,Hiking Backpack,Sports & Outdoors,1,75.0,75.0,2026-06-10 23:00:42,Cash on Delivery,Los Angeles
+TXN10808,CUST1027,Sebastian Allen,PROD4004,Gel Pen Pack (10 colors),Office Supplies,3,12.0,36.0,2026-01-02 18:21:39,Cash on Delivery,San Antonio
+TXN10809,CUST1100,Customer Ref 100,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2026-01-04 00:10:02,Cash on Delivery,Dallas
+TXN10810,CUST1091,Customer Ref 91,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2025-08-21 10:15:01,Cash on Delivery,Los Angeles
+TXN10811,CUST1124,Customer Ref 124,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2025-08-06 06:57:03,Net Banking,New York
+TXN10812,CUST1061,Customer Ref 61,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2025-09-14 14:42:27,Net Banking,Los Angeles
+TXN10813,CUST1055,Customer Ref 55,PROD3002,Air Fryer,Home & Kitchen,1,120.0,120.0,2026-01-10 13:42:33,Net Banking,Philadelphia
+TXN10814,CUST1001,Liam Neeson,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2025-11-28 13:38:33,Cash on Delivery,San Jose
+TXN10815,CUST1015,Daniel Harris,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2025-08-13 22:55:50,Card,San Antonio
+TXN10816,CUST1090,Customer Ref 90,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2025-10-28 16:47:28,Cash on Delivery,San Jose
+TXN10817,CUST1111,Customer Ref 111,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-04-20 01:44:30,Net Banking,San Jose
+TXN10818,CUST1108,Customer Ref 108,PROD1001,Wireless Mouse,Electronics,2,25.0,50.0,2025-10-16 19:27:04,Net Banking,Houston
+TXN10819,CUST1085,Customer Ref 85,PROD4004,Gel Pen Pack (10 colors),Office Supplies,4,12.0,48.0,2025-11-09 09:15:25,Card,San Antonio
+TXN10820,CUST1041,Customer Ref 41,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2025-12-10 11:44:17,Net Banking,San Antonio
+TXN10821,CUST1113,Customer Ref 113,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-08-26 05:03:53,Cash on Delivery,Los Angeles
+TXN10822,CUST1028,Sofia Young,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2026-04-13 03:41:38,Wallet,Chicago
+TXN10823,CUST1106,Customer Ref 106,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-02-14 17:41:19,Card,San Jose
+TXN10824,CUST1042,Customer Ref 42,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-03-12 15:49:17,Wallet,Dallas
+TXN10825,CUST1041,Customer Ref 41,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,1,24.99,24.99,2025-09-09 05:20:36,Card,Los Angeles
+TXN10826,CUST1072,Customer Ref 72,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-11-04 19:47:57,UPI,Phoenix
+TXN10827,CUST1057,Customer Ref 57,PROD1005,Mechanical Keyboard,Electronics,1,89.99,89.99,2025-10-29 15:26:57,Wallet,Chicago
+TXN10828,CUST1136,Customer Ref 136,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2026-03-01 12:02:58,UPI,Dallas
+TXN10829,CUST1008,Isabella Wilson,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2026-04-28 12:57:56,Wallet,Los Angeles
+TXN10830,CUST1028,Sofia Young,PROD2005,Cotton T-Shirt,Fashion,3,19.99,59.97,2025-10-06 10:28:44,UPI,Phoenix
+TXN10831,CUST1042,Customer Ref 42,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2026-05-24 19:03:41,Net Banking,New York
+TXN10832,CUST1028,Sofia Young,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-12-28 00:30:38,Cash on Delivery,San Jose
+TXN10833,CUST1057,Customer Ref 57,PROD3003,Blender,Home & Kitchen,2,49.99,99.98,2025-08-14 00:18:18,UPI,Phoenix
+TXN10834,CUST1035,Levi Adams,PROD4004,Gel Pen Pack (10 colors),Office Supplies,2,12.0,24.0,2026-03-22 21:27:26,UPI,Philadelphia
+TXN10835,CUST1061,Customer Ref 61,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2025-10-13 22:04:14,UPI,Philadelphia
+TXN10836,CUST1055,Customer Ref 55,PROD1003,Smart Watch,Electronics,1,199.99,199.99,2026-07-16 18:41:05,Cash on Delivery,New York
+TXN10837,CUST1130,Customer Ref 130,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-05-02 16:01:14,UPI,Phoenix
+TXN10838,CUST1059,Customer Ref 59,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2025-12-24 05:46:47,Cash on Delivery,New York
+TXN10839,CUST1091,Customer Ref 91,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2025-10-03 09:32:00,Net Banking,Philadelphia
+TXN10840,CUST1148,Customer Ref 148,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2026-01-19 16:24:29,UPI,San Antonio
+TXN10841,CUST1041,Customer Ref 41,PROD2005,Cotton T-Shirt,Fashion,4,19.99,79.96,2025-09-15 21:51:00,Card,New York
+TXN10842,CUST1148,Customer Ref 148,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-10-31 18:23:03,UPI,Houston
+TXN10843,CUST1101,Customer Ref 101,PROD5003,Camping Tent,Sports & Outdoors,3,120.0,360.0,2025-12-18 02:50:42,Net Banking,San Antonio
+TXN10844,CUST1099,Customer Ref 99,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-04-05 18:47:17,Net Banking,Chicago
+TXN10845,CUST1051,Customer Ref 51,PROD2005,Cotton T-Shirt,Fashion,3,19.99,59.97,2026-05-21 20:01:43,Cash on Delivery,Dallas
+TXN10846,CUST1057,Customer Ref 57,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2026-06-19 14:37:43,Card,Phoenix
+TXN10847,CUST1115,Customer Ref 115,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2026-05-26 22:07:27,Net Banking,New York
+TXN10848,CUST1067,Customer Ref 67,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-07-05 09:27:06,Card,San Jose
+TXN10849,CUST1072,Customer Ref 72,PROD4005,Monitor Stand,Office Supplies,1,34.99,34.99,2026-01-11 22:19:12,Wallet,Phoenix
+TXN10850,CUST1003,Noah Smith,PROD5005,Hiking Backpack,Sports & Outdoors,3,75.0,225.0,2025-10-24 05:19:54,Wallet,Dallas
+TXN10851,CUST1067,Customer Ref 67,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2026-01-22 12:53:34,Net Banking,Philadelphia
+TXN10852,CUST1131,Customer Ref 131,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2026-07-08 03:44:17,Wallet,San Diego
+TXN10853,CUST1036,Scarlett Baker,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2026-03-19 20:41:33,Wallet,Philadelphia
+TXN10854,CUST1066,Customer Ref 66,PROD5004,Sleeping Bag,Sports & Outdoors,2,39.99,79.98,2025-09-22 14:01:34,Cash on Delivery,Philadelphia
+TXN10855,CUST1084,Customer Ref 84,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-02-06 14:10:46,UPI,Phoenix
+TXN10856,CUST1010,Sophia Taylor,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2025-10-17 05:28:32,Cash on Delivery,Chicago
+TXN10857,CUST1027,Sebastian Allen,PROD2003,Running Shoes,Fashion,3,65.0,195.0,2025-08-04 11:31:51,Cash on Delivery,Los Angeles
+TXN10858,CUST1004,Olivia Johnson,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2026-03-22 15:35:48,Net Banking,Los Angeles
+TXN10859,CUST1060,Customer Ref 60,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2026-07-14 16:14:26,Net Banking,San Antonio
+TXN10860,CUST1077,Customer Ref 77,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2026-03-24 12:45:38,UPI,Houston
+TXN10861,CUST1144,Customer Ref 144,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2026-07-04 06:58:35,Wallet,Dallas
+TXN10862,CUST1117,Customer Ref 117,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2026-04-16 12:35:12,Cash on Delivery,San Antonio
+TXN10863,CUST1003,Noah Smith,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-10-15 15:23:06,UPI,San Antonio
+TXN10864,CUST1109,Customer Ref 109,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-10-05 21:29:29,Net Banking,New York
+TXN10865,CUST1071,Customer Ref 71,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2025-12-12 14:36:42,Wallet,Dallas
+TXN10866,CUST1068,Customer Ref 68,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2025-09-11 12:14:58,UPI,Dallas
+TXN10867,CUST1022,Abigail Rodriguez,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2026-02-05 20:54:16,Wallet,Dallas
+TXN10868,CUST1040,Alice Cooper,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-11-20 23:46:01,Net Banking,Phoenix
+TXN10869,CUST1110,Customer Ref 110,PROD2002,Denim Jacket,Fashion,4,79.99,319.96,2025-12-28 01:54:32,Net Banking,San Jose
+TXN10870,CUST1130,Customer Ref 130,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-10-22 20:53:11,Card,Phoenix
+TXN10871,CUST1018,Harper Garcia,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-08-30 22:59:37,Net Banking,Dallas
+TXN10872,CUST1078,Customer Ref 78,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2025-08-12 00:18:48,Card,Dallas
+TXN10873,CUST1113,Customer Ref 113,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2025-09-05 02:22:11,Wallet,Chicago
+TXN10874,CUST1084,Customer Ref 84,PROD1003,Smart Watch,Electronics,3,199.99,599.97,2025-12-07 22:26:49,Wallet,San Jose
+TXN10875,CUST1019,Joseph Martinez,PROD3002,Air Fryer,Home & Kitchen,3,120.0,360.0,2026-07-09 15:57:40,Cash on Delivery,Chicago
+TXN10876,CUST1105,Customer Ref 105,PROD2003,Running Shoes,Fashion,2,65.0,130.0,2025-07-30 06:23:26,Net Banking,Phoenix
+TXN10877,CUST1042,Customer Ref 42,PROD3005,Chef Knife Set,Home & Kitchen,1,135.0,135.0,2026-06-25 18:15:18,Wallet,Houston
+TXN10878,CUST1082,Customer Ref 82,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2026-01-19 12:29:40,Wallet,San Diego
+TXN10879,CUST1055,Customer Ref 55,PROD3005,Chef Knife Set,Home & Kitchen,1,135.0,135.0,2025-12-27 17:37:44,Wallet,Los Angeles
+TXN10880,CUST1128,Customer Ref 128,PROD2003,Running Shoes,Fashion,1,65.0,65.0,2025-10-08 19:43:57,UPI,Chicago
+TXN10881,CUST1122,Customer Ref 122,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-10-29 12:00:06,Card,San Diego
+TXN10882,CUST1090,Customer Ref 90,PROD3001,Coffee Maker,Home & Kitchen,2,89.99,179.98,2025-12-07 01:37:18,UPI,Chicago
+TXN10883,CUST1085,Customer Ref 85,PROD3003,Blender,Home & Kitchen,4,49.99,199.96,2026-01-03 04:22:52,Cash on Delivery,Dallas
+TXN10884,CUST1095,Customer Ref 95,PROD4004,Gel Pen Pack (10 colors),Office Supplies,4,12.0,48.0,2026-05-28 07:07:56,Cash on Delivery,Chicago
+TXN10885,CUST1085,Customer Ref 85,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2026-07-13 11:15:38,Cash on Delivery,San Diego
+TXN10886,CUST1001,Liam Neeson,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-06-28 05:02:21,Cash on Delivery,New York
+TXN10887,CUST1038,Jane Smith,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2025-12-01 10:05:07,Net Banking,Philadelphia
+TXN10888,CUST1028,Sofia Young,PROD1005,Mechanical Keyboard,Electronics,3,89.99,269.97,2026-01-12 13:44:42,Cash on Delivery,Houston
+TXN10889,CUST1082,Customer Ref 82,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2026-06-28 19:59:03,Cash on Delivery,San Antonio
+TXN10890,CUST1009,Benjamin Moore,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-02-10 16:35:57,Cash on Delivery,San Diego
+TXN10891,CUST1130,Customer Ref 130,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-01-25 01:55:37,UPI,San Diego
+TXN10892,CUST1055,Customer Ref 55,PROD4004,Gel Pen Pack (10 colors),Office Supplies,4,12.0,48.0,2025-09-24 08:25:07,UPI,Chicago
+TXN10893,CUST1007,James Miller,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2026-06-22 07:08:25,Cash on Delivery,Houston
+TXN10894,CUST1031,Matthew Lopez,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2025-12-31 22:13:19,UPI,Philadelphia
+TXN10895,CUST1081,Customer Ref 81,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2025-08-28 19:58:01,Wallet,Phoenix
+TXN10896,CUST1059,Customer Ref 59,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2025-12-03 08:06:39,Wallet,Houston
+TXN10897,CUST1002,Emma Watson,PROD5003,Camping Tent,Sports & Outdoors,2,120.0,240.0,2025-08-24 01:43:57,Card,New York
+TXN10898,CUST1068,Customer Ref 68,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,4,45.0,180.0,2025-11-06 10:59:22,UPI,Dallas
+TXN10899,CUST1047,Customer Ref 47,PROD2003,Running Shoes,Fashion,4,65.0,260.0,2026-01-27 00:30:08,Card,Dallas
+TXN10900,CUST1091,Customer Ref 91,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-07-16 10:11:27,Wallet,New York
+TXN10901,CUST1012,Mia Thomas,PROD2003,Running Shoes,Fashion,2,65.0,130.0,2026-05-26 14:12:26,Card,San Antonio
+TXN10902,CUST1107,Customer Ref 107,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2026-04-05 13:05:28,Net Banking,Chicago
+TXN10903,CUST1124,Customer Ref 124,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-01-10 03:14:57,Cash on Delivery,Houston
+TXN10904,CUST1009,Benjamin Moore,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-09-13 12:16:40,Net Banking,Phoenix
+TXN10905,CUST1058,Customer Ref 58,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2025-10-10 05:51:21,Net Banking,Dallas
+TXN10906,CUST1143,Customer Ref 143,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-03-09 13:37:38,UPI,Phoenix
+TXN10907,CUST1141,Customer Ref 141,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-03-21 12:11:13,Wallet,Los Angeles
+TXN10908,CUST1080,Customer Ref 80,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-09-21 15:06:29,UPI,Houston
+TXN10909,CUST1104,Customer Ref 104,PROD4001,Ergonomic Desk Chair,Office Supplies,2,189.99,379.98,2026-05-13 17:43:29,Card,Phoenix
+TXN10910,CUST1022,Abigail Rodriguez,PROD3003,Blender,Home & Kitchen,1,49.99,49.99,2026-01-12 20:25:57,Wallet,Dallas
+TXN10911,CUST1013,Alexander Jackson,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2026-01-09 13:37:26,Wallet,San Antonio
+TXN10912,CUST1080,Customer Ref 80,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-07-18 18:47:07,Cash on Delivery,Houston
+TXN10913,CUST1062,Customer Ref 62,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2026-01-18 05:50:34,Net Banking,
+TXN10914,CUST1003,Noah Smith,PROD2001,Leather Wallet,Fashion,2,39.99,79.98,2026-06-29 11:36:18,UPI,Dallas
+TXN10915,CUST1077,Customer Ref 77,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-06-02 23:58:59,Card,Phoenix
+TXN10916,CUST1035,Levi Adams,PROD4001,Ergonomic Desk Chair,Office Supplies,4,189.99,759.96,2025-10-10 13:21:56,Cash on Delivery,Dallas
+TXN10917,CUST1094,Customer Ref 94,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2025-10-30 04:43:44,Card,San Antonio
+TXN10918,CUST1115,Customer Ref 115,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2026-01-08 13:09:18,UPI,Houston
+TXN10919,CUST1113,Customer Ref 113,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2025-10-24 19:13:11,UPI,Houston
+TXN10920,CUST1125,Customer Ref 125,PROD2004,Classic Sunglasses,Fashion,2,45.0,90.0,2026-01-22 13:57:52,Wallet,Houston
+TXN10921,CUST1063,Customer Ref 63,PROD2003,Running Shoes,Fashion,2,65.0,130.0,2026-02-18 06:32:39,Card,Phoenix
+TXN10922,CUST1072,Customer Ref 72,PROD1004,Noise Cancelling Headphones,Electronics,4,149.99,599.96,2025-12-16 08:45:38,UPI,Houston
+TXN10923,CUST1034,Madison Green,PROD1005,Mechanical Keyboard,Electronics,4,89.99,359.96,2025-09-24 05:34:55,Cash on Delivery,Dallas
+TXN10924,CUST1006,Ava Davis,PROD4003,Notebook Planner,Office Supplies,3,15.5,46.5,2025-07-21 12:43:56,Cash on Delivery,Houston
+TXN10925,CUST1078,Customer Ref 78,PROD4005,Monitor Stand,Office Supplies,2,34.99,69.98,2026-03-15 16:24:44,Net Banking,Phoenix
+TXN10926,CUST1140,Customer Ref 140,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,4,45.0,180.0,2026-01-09 15:59:02,Cash on Delivery,San Antonio
+TXN10927,CUST1102,Customer Ref 102,PROD3005,Chef Knife Set,Home & Kitchen,4,135.0,540.0,2025-11-18 14:16:58,UPI,San Jose
+TXN10928,CUST1118,Customer Ref 118,PROD3002,Air Fryer,Home & Kitchen,4,120.0,480.0,2026-03-13 22:37:53,Card,San Antonio
+TXN10929,CUST1007,James Miller,PROD2004,Classic Sunglasses,Fashion,1,45.0,45.0,2026-01-28 05:54:01,Wallet,Philadelphia
+TXN10930,CUST1045,Customer Ref 45,PROD2002,Denim Jacket,Fashion,1,79.99,79.99,2025-12-08 09:30:59,Cash on Delivery,New York
+TXN10931,CUST1061,Customer Ref 61,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2025-08-09 00:11:16,UPI,San Diego
+TXN10932,CUST1060,Customer Ref 60,PROD1004,Noise Cancelling Headphones,Electronics,1,149.99,149.99,2026-03-12 13:05:13,UPI,Philadelphia
+TXN10933,CUST1128,Customer Ref 128,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,4,45.0,180.0,2025-10-10 14:40:24,Net Banking,Houston
+TXN10934,CUST1022,Abigail Rodriguez,PROD2001,Leather Wallet,Fashion,4,39.99,159.96,2026-05-12 01:44:57,UPI,Houston
+TXN10935,CUST1148,Customer Ref 148,PROD4002,LED Desk Lamp,Office Supplies,4,29.99,119.96,2026-05-21 16:31:18,Net Banking,San Diego
+TXN10936,CUST1127,Customer Ref 127,PROD3002,Air Fryer,Home & Kitchen,4,120.0,480.0,2025-12-29 09:50:29,Cash on Delivery,New York
+TXN10937,CUST1010,Sophia Taylor,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2026-02-03 01:14:22,Wallet,Chicago
+TXN10938,CUST1116,Customer Ref 116,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-04-26 22:03:29,Wallet,Philadelphia
+TXN10939,CUST1065,Customer Ref 65,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,2,45.0,90.0,2025-12-06 20:10:50,Cash on Delivery,San Antonio
+TXN10940,CUST1072,Customer Ref 72,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2025-12-06 20:37:15,Wallet,Philadelphia
+TXN10941,CUST1136,Customer Ref 136,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-01-02 18:02:29,Wallet,San Diego
+TXN10942,CUST1118,Customer Ref 118,PROD3002,Air Fryer,Home & Kitchen,2,120.0,240.0,2026-01-17 15:45:47,UPI,Philadelphia
+TXN10943,CUST1007,James Miller,PROD2004,Classic Sunglasses,Fashion,4,45.0,180.0,2025-11-21 21:08:31,Card,Dallas
+TXN10944,CUST1003,Noah Smith,PROD3003,Blender,Home & Kitchen,3,49.99,149.97,2025-12-28 18:07:45,Cash on Delivery,San Diego
+TXN10945,CUST1080,Customer Ref 80,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-01-18 22:46:41,Net Banking,Houston
+TXN10946,CUST1130,Customer Ref 130,PROD5001,Yoga Mat,Sports & Outdoors,3,29.99,89.97,2026-03-11 18:26:29,Cash on Delivery,San Diego
+TXN10947,CUST1027,Sebastian Allen,PROD2004,Classic Sunglasses,Fashion,3,45.0,135.0,2025-11-28 04:04:12,Card,San Diego
+TXN10948,CUST1122,Customer Ref 122,PROD1002,Bluetooth Speaker,Electronics,1,59.99,59.99,2025-08-20 21:23:36,UPI,Chicago
+TXN10949,CUST1040,Alice Cooper,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,2,24.99,49.98,2025-12-09 11:45:01,Net Banking,New York
+TXN10950,CUST1124,Customer Ref 124,PROD4004,Gel Pen Pack (10 colors),Office Supplies,3,12.0,36.0,2026-01-16 02:05:50,UPI,Houston
+TXN10951,CUST1003,Noah Smith,PROD5001,Yoga Mat,Sports & Outdoors,1,29.99,29.99,2026-02-10 09:43:20,Card,Philadelphia
+TXN10952,CUST1024,Emily Lee,PROD3002,Air Fryer,Home & Kitchen,1,120.0,120.0,2026-03-23 01:44:46,Card,San Antonio
+TXN10953,CUST1108,Customer Ref 108,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2025-08-30 03:08:40,Card,Chicago
+TXN10954,CUST1148,Customer Ref 148,PROD4001,Ergonomic Desk Chair,Office Supplies,1,189.99,189.99,2026-02-10 12:20:00,UPI,Houston
+TXN10955,CUST1008,Isabella Wilson,PROD4002,LED Desk Lamp,Office Supplies,2,29.99,59.98,2026-06-03 16:42:43,UPI,Los Angeles
+TXN10956,CUST1106,Customer Ref 106,PROD3004,Stainless Steel Water Bottle,Home & Kitchen,4,24.99,99.96,2026-06-09 17:33:53,Cash on Delivery,Chicago
+TXN10957,CUST1103,Customer Ref 103,PROD5001,Yoga Mat,Sports & Outdoors,2,29.99,59.98,2026-07-12 21:52:42,Net Banking,Phoenix
+TXN10958,CUST1133,Customer Ref 133,PROD1001,Wireless Mouse,Electronics,4,25.0,100.0,2025-08-21 18:19:58,Net Banking,San Jose
+TXN10959,CUST1051,Customer Ref 51,PROD1004,Noise Cancelling Headphones,Electronics,3,149.99,449.97,2025-11-20 06:39:12,Card,Chicago
+TXN10960,CUST1054,Customer Ref 54,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2025-11-06 13:11:48,Wallet,Philadelphia
+TXN10961,CUST1137,Customer Ref 137,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-01-10 18:58:56,UPI,Houston
+TXN10962,CUST1099,Customer Ref 99,PROD1002,Bluetooth Speaker,Electronics,4,59.99,239.96,2025-11-26 19:40:37,Net Banking,Chicago
+TXN10963,CUST1147,Customer Ref 147,PROD5002,Dumbbell Set (20 lbs),Sports & Outdoors,3,45.0,135.0,2026-04-30 08:07:24,Card,Phoenix
+TXN10964,CUST1092,Customer Ref 92,PROD3001,Coffee Maker,Home & Kitchen,3,89.99,269.97,2026-05-15 11:06:26,Card,San Jose
+TXN10965,CUST1067,Customer Ref 67,PROD2001,Leather Wallet,Fashion,2,39.99,79.98,2025-09-24 07:46:07,UPI,San Antonio
+TXN10966,CUST1022,Abigail Rodriguez,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2025-12-11 21:36:10,Net Banking,San Jose
+TXN10967,CUST1125,Customer Ref 125,PROD1004,Noise Cancelling Headphones,Electronics,2,149.99,299.98,2025-11-08 08:50:02,Cash on Delivery,Houston
+TXN10968,CUST1066,Customer Ref 66,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-06-28 15:06:36,UPI,Chicago
+TXN10969,CUST1033,Jackson Scott,PROD3001,Coffee Maker,Home & Kitchen,1,89.99,89.99,2026-02-19 09:12:03,Net Banking,Houston
+TXN10970,CUST1036,Scarlett Baker,PROD1001,Wireless Mouse,Electronics,3,25.0,75.0,2026-04-27 07:15:32,Cash on Delivery,Phoenix
+TXN10971,CUST1097,Customer Ref 97,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2026-05-01 22:24:36,Card,San Diego
+TXN10972,CUST1096,Customer Ref 96,PROD5003,Camping Tent,Sports & Outdoors,4,120.0,480.0,2025-10-26 14:20:31,Wallet,Houston
+TXN10973,CUST1097,Customer Ref 97,PROD1002,Bluetooth Speaker,Electronics,2,59.99,119.98,2026-01-04 05:59:34,Net Banking,New York
+TXN10974,CUST1092,Customer Ref 92,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-03-09 00:15:54,Net Banking,Houston
+TXN10975,CUST1074,Customer Ref 74,PROD5005,Hiking Backpack,Sports & Outdoors,2,75.0,150.0,2025-08-10 21:16:58,Cash on Delivery,Chicago
+TXN10976,CUST1007,James Miller,PROD5003,Camping Tent,Sports & Outdoors,1,120.0,120.0,2026-01-06 21:15:59,UPI,Los Angeles
+TXN10977,CUST1003,Noah Smith,PROD4003,Notebook Planner,Office Supplies,1,15.5,15.5,2026-02-18 18:08:33,Cash on Delivery,San Antonio
+TXN10978,CUST1073,Customer Ref 73,PROD5004,Sleeping Bag,Sports & Outdoors,1,39.99,39.99,2026-03-11 01:50:11,Wallet,Dallas
+TXN10979,CUST1132,Customer Ref 132,PROD5005,Hiking Backpack,Sports & Outdoors,4,75.0,300.0,2026-02-10 07:56:39,Card,New York
+TXN10980,CUST1084,Customer Ref 84,PROD4004,Gel Pen Pack (10 colors),Office Supplies,3,12.0,36.0,2026-06-06 19:50:27,Card,Philadelphia
+TXN10981,CUST1009,Benjamin Moore,PROD3003,Blender,Home & Kitchen,2,49.99,99.98,2025-12-06 14:06:41,Wallet,Los Angeles
+TXN10982,CUST1021,David Clark,PROD2004,Classic Sunglasses,Fashion,1,45.0,45.0,2025-09-01 18:23:15,UPI,Phoenix
+TXN10983,CUST1071,Customer Ref 71,PROD4003,Notebook Planner,Office Supplies,2,15.5,31.0,2025-12-07 21:40:53,UPI,San Diego
+TXN10984,CUST1008,Isabella Wilson,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2025-07-29 08:03:20,Wallet,Dallas
+TXN10985,CUST1040,Alice Cooper,PROD2002,Denim Jacket,Fashion,3,79.99,239.97,2026-07-12 15:11:24,Wallet,Houston
+TXN10986,CUST1016,Amelia Martin,PROD4004,Gel Pen Pack (10 colors),Office Supplies,1,12.0,12.0,2026-03-17 13:38:29,Cash on Delivery,San Jose
+TXN10987,CUST1021,David Clark,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-04-14 22:32:29,Net Banking,San Antonio
+TXN10988,CUST1129,Customer Ref 129,PROD5004,Sleeping Bag,Sports & Outdoors,4,39.99,159.96,2026-02-12 19:44:25,Cash on Delivery,Houston
+TXN10989,CUST1066,Customer Ref 66,PROD2001,Leather Wallet,Fashion,2,39.99,79.98,2026-02-01 12:35:16,UPI,San Jose
+TXN10990,CUST1045,Customer Ref 45,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2026-03-20 02:33:36,Card,San Antonio
+TXN10991,CUST1060,Customer Ref 60,PROD4002,LED Desk Lamp,Office Supplies,1,29.99,29.99,2026-01-31 16:36:52,Cash on Delivery,Phoenix
+TXN10992,CUST1056,Customer Ref 56,PROD2002,Denim Jacket,Fashion,2,79.99,159.98,2026-07-16 01:01:53,Card,Houston
+TXN10993,CUST1078,Customer Ref 78,PROD1003,Smart Watch,Electronics,4,199.99,799.96,2026-05-30 10:41:09,Cash on Delivery,Los Angeles
+TXN10994,CUST1124,Customer Ref 124,PROD3005,Chef Knife Set,Home & Kitchen,2,135.0,270.0,2025-09-12 13:04:42,Wallet,New York
+TXN10995,CUST1119,Customer Ref 119,PROD1001,Wireless Mouse,Electronics,1,25.0,25.0,2026-04-19 01:50:20,Card,Los Angeles
+TXN10996,CUST1026,Elizabeth Hall,PROD3001,Coffee Maker,Home & Kitchen,4,89.99,359.96,2025-08-11 09:19:27,Wallet,San Jose
+TXN10997,CUST1055,Customer Ref 55,PROD4001,Ergonomic Desk Chair,Office Supplies,3,189.99,569.97,2026-05-06 06:28:59,Cash on Delivery,New York
+TXN10998,CUST1092,Customer Ref 92,PROD4002,LED Desk Lamp,Office Supplies,3,29.99,89.97,2025-09-06 01:02:38,Wallet,Dallas
+TXN10999,CUST1066,Customer Ref 66,PROD2001,Leather Wallet,Fashion,3,39.99,119.97,2025-09-02 18:47:01,Card,Phoenix
+TXN11000,CUST1008,Isabella Wilson,PROD2004,Classic Sunglasses,Fashion,1,45.0,45.0,2025-10-18 13:31:01,UPI,San Diego

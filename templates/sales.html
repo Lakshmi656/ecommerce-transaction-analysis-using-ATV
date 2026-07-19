@@ -1,0 +1,83 @@
+{% extends 'base.html' %}
+
+{% block title %}Sales Analysis - ATV Analytics{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    <div class="content-header">
+        <div>
+            <h1 class="page-title">Sales Trends & Geography</h1>
+            <p class="page-subtitle">Examine order revenue, historical timelines, and geographical performance indicators.</p>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <!-- Monthly Performance breakdown table -->
+        <div class="col-lg-7">
+            <div class="glass-card h-100">
+                <div class="chart-header">
+                    <h5 class="chart-title"><i class="fa-solid fa-calendar-days text-primary me-2"></i>Monthly Sales Matrix</h5>
+                    <span class="badge-pill badge-info"><i class="fa-solid fa-clock"></i> Monthly breakdown</span>
+                </div>
+                
+                <div class="custom-table-container">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>Month</th>
+                                <th class="text-end">Revenue</th>
+                                <th class="text-end">Transactions</th>
+                                <th class="text-end">Average Order Size (ATV)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for m in monthly_trends %}
+                            <tr>
+                                <td style="font-weight: 700; color: var(--text-primary);">{{ m.month_key }}</td>
+                                <td class="text-end" style="font-weight: 700; color: var(--primary);">${{ "{:,.2f}".format(m.total_revenue) }}</td>
+                                <td class="text-end" style="font-weight: 500;">{{ "{:,}".format(m.txn_count) }}</td>
+                                <td class="text-end" style="font-weight: 600; color: var(--accent);">${{ "{:,.2f}".format(m.monthly_atv) }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Geographical Performance table (Cities) -->
+        <div class="col-lg-5">
+            <div class="glass-card h-100">
+                <div class="chart-header">
+                    <h5 class="chart-title"><i class="fa-solid fa-map-location-dot text-accent me-2"></i>Geographical Performance</h5>
+                    <span class="badge-pill badge-success"><i class="fa-solid fa-earth-americas"></i> City rankings</span>
+                </div>
+                
+                <div class="custom-table-container">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>City</th>
+                                <th class="text-end">Revenue</th>
+                                <th class="text-end">ATV</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for c in city_sales %}
+                            <tr>
+                                <td style="font-weight: 600; color: var(--text-primary);">
+                                    <i class="fa-solid fa-location-dot text-muted me-1" style="font-size: 0.8rem;"></i>
+                                    {{ c.city }}
+                                </td>
+                                <td class="text-end" style="font-weight: 700;">${{ "{:,.2f}".format(c.total_revenue) }}</td>
+                                <td class="text-end" style="font-weight: 600; color: var(--accent);">${{ "{:,.2f}".format(c.atv) }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

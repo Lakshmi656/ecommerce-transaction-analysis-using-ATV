@@ -1,0 +1,137 @@
+{% extends 'base.html' %}
+
+{% block title %}Transactions - ATV Analytics{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    <div class="content-header flex-wrap gap-3">
+        <div>
+            <h1 class="page-title">Transaction History Ledger</h1>
+            <p class="page-subtitle">Browse, query, and search imported orders. Values displayed are parsed and cleansed.</p>
+        </div>
+        
+        <!-- Search bar -->
+        <form action="{{ url_for('transactions') }}" method="GET" class="d-flex align-items-center gap-2">
+            <div class="position-relative">
+                <input type="text" name="search" class="btn-secondary-premium text-start" style="padding-left: 2.2rem; cursor: text; min-width: 250px;" placeholder="Search ID, name, city..." value="{{ search }}">
+                <i class="fa-solid fa-magnifying-glass text-muted position-absolute" style="left: 1rem; top: 50%; transform: translateY(-50%); pointer-events: none;"></i>
+            </div>
+            <button type="submit" class="btn-premium">
+                <span>Filter</span>
+            </button>
+            {% if search %}
+            <a href="{{ url_for('transactions') }}" class="btn-secondary-premium text-danger" title="Clear Filter">
+                <i class="fa-solid fa-circle-xmark"></i>
+            </a>
+            {% endif %}
+        </form>
+    </div>
+
+    <!-- Data Cleaning Summary Alert Card -->
+    {% if import_stats and page == 1 and not search %}
+    <div class="glass-card mb-4" style="border-left: 4px solid var(--primary); padding: 1.2rem 1.5rem;">
+        <h6 style="font-weight: 700; color: var(--primary);" class="mb-2"><i class="fa-solid fa-wand-magic-sparkles me-1"></i> Data Cleansing Report</h6>
+        <div class="row g-2 text-secondary" style="font-size: 0.82rem;">
+            <div class="col-md-3"><strong>Initial Rows:</strong> {{ import_stats.initial_rows }}</div>
+            <div class="col-md-3"><strong>Duplicate Records Removed:</strong> {{ import_stats.duplicates_removed }}</div>
+            <div class="col-md-3"><strong>Missing Values Handled:</strong> {{ import_stats.missing_values }}</div>
+            <div class="col-md-3"><strong>Cleaned Records Imported:</strong> {{ import_stats.cleaned_rows }}</div>
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Ledger Table -->
+    <div class="glass-card mb-4">
+        <div class="chart-header">
+            <h5 class="chart-title">Cleaned Ledger Records (Showing {{ transactions|length }} of {{ total_count }} rows)</h5>
+        </div>
+
+        <div class="custom-table-container">
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>Txn ID</th>
+                        <th>Customer</th>
+                        <th>Product & Category</th>
+                        <th class="text-end">Qty</th>
+                        <th class="text-end">Unit Price</th>
+                        <th class="text-end">Total Amount</th>
+                        <th>Order Date</th>
+                        <th>Payment</th>
+                        <th>City</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for t in transactions %}
+                    <tr>
+                        <td style="font-weight: 700; color: var(--text-primary);">{{ t.transaction_id }}</td>
+                        <td>
+                            <div style="font-weight: 600; color: var(--text-primary);">{{ t.customer_name }}</div>
+                            <span class="text-muted" style="font-size: 0.75rem;">ID: {{ t.customer_id }}</span>
+                        </td>
+                        <td>
+                            <div style="font-weight: 500; color: var(--text-primary);">{{ t.product_name }}</div>
+                            <span class="badge-pill badge-info" style="font-size: 0.7rem; padding: 0.1rem 0.4rem; margin-top: 0.2rem;">{{ t.category }}</span>
+                        </td>
+                        <td class="text-end">{{ t.quantity }}</td>
+                        <td class="text-end">${{ "{:,.2f}".format(t.unit_price) }}</td>
+                        <td class="text-end" style="font-weight: 700; color: var(--primary);">${{ "{:,.2f}".format(t.total_amount) }}</td>
+                        <td style="font-size: 0.82rem;">{{ t.order_date }}</td>
+                        <td>
+                            <span class="badge-pill {% if t.payment_method == 'Unknown' %}badge-warning{% else %}badge-success{% endif %}" style="font-size: 0.75rem;">
+                                {{ t.payment_method }}
+                            </span>
+                        </td>
+                        <td>{{ t.city }}</td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="9" class="text-center py-4 text-muted">No transactions found matching your criteria.</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Pagination Controls -->
+        {% if total_pages > 1 %}
+        <div class="d-flex justify-content-between align-items-center mt-4">
+            <span class="text-secondary" style="font-size: 0.85rem;">Page {{ page }} of {{ total_pages }}</span>
+            <nav>
+                <ul class="pagination mb-0 gap-1">
+                    <!-- Previous Button -->
+                    <li class="page-item {% if page == 1 %}disabled{% endif %}">
+                        <a class="btn-secondary-premium py-1 px-3" href="{{ url_for('transactions', page=page-1, search=search) }}">
+                            <i class="fa-solid fa-chevron-left" style="font-size: 0.8rem;"></i>
+                        </a>
+                    </li>
+                    
+                    <!-- Page Numbers (truncated view helper) -->
+                    {% set max_shown = 5 %}
+                    {% set start_page = [1, page - 2]|max %}
+                    {% set end_page = [total_pages, start_page + max_shown - 1]|min %}
+                    {% if end_page - start_page < max_shown - 1 %}
+                        {% set start_page = [1, end_page - max_shown + 1]|max %}
+                    {% endif %}
+                    
+                    {% for p in range(start_page, end_page + 1) %}
+                    <li class="page-item">
+                        <a class="{% if p == page %}btn-premium{% else %}btn-secondary-premium{% endif %} py-1 px-3" href="{{ url_for('transactions', page=p, search=search) }}">
+                            {{ p }}
+                        </a>
+                    </li>
+                    {% endfor %}
+
+                    <!-- Next Button -->
+                    <li class="page-item {% if page == total_pages %}disabled{% endif %}">
+                        <a class="btn-secondary-premium py-1 px-3" href="{{ url_for('transactions', page=page+1, search=search) }}">
+                            <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

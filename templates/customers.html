@@ -1,0 +1,169 @@
+{% extends 'base.html' %}
+
+{% block title %}Customer Analysis - ATV Analytics{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    <div class="content-header">
+        <div>
+            <h1 class="page-title">Customer Segmentation & Loyalty</h1>
+            <p class="page-subtitle">Understand customer behavior, spend frequency, and repeat purchase patterns.</p>
+        </div>
+    </div>
+
+    <!-- Customer Statistics Cards -->
+    <div class="row g-4 mb-4">
+        <!-- Unique Customers -->
+        <div class="col-md-4">
+            <div class="glass-card d-flex align-items-center justify-content-between">
+                <div>
+                    <span class="text-secondary" style="font-size: 0.85rem; font-weight: 600; text-transform: uppercase;">Total Customers</span>
+                    <h3 class="mb-0 mt-1" style="font-weight: 800; font-family: var(--font-heading);">{{ "{:,}".format(repeat_stats.total_customers) }}</h3>
+                    <p class="text-muted mb-0 mt-1" style="font-size: 0.75rem;">Unique customer codes found</p>
+                </div>
+                <div class="kpi-icon-container" style="background: rgba(99, 102, 241, 0.15); color: var(--primary);">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Repeat Customers -->
+        <div class="col-md-4">
+            <div class="glass-card d-flex align-items-center justify-content-between">
+                <div>
+                    <span class="text-secondary" style="font-size: 0.85rem; font-weight: 600; text-transform: uppercase;">Repeat Customers</span>
+                    <h3 class="mb-0 mt-1" style="font-weight: 800; font-family: var(--font-heading);">{{ "{:,}".format(repeat_stats.repeat_customers) }}</h3>
+                    <p class="text-muted mb-0 mt-1" style="font-size: 0.75rem;">Customers with &gt;1 order</p>
+                </div>
+                <div class="kpi-icon-container" style="background: rgba(16, 185, 129, 0.15); color: #10b981;">
+                    <i class="fa-solid fa-arrows-spin"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Repeat Rate -->
+        <div class="col-md-4">
+            <div class="glass-card d-flex align-items-center justify-content-between">
+                <div>
+                    <span class="text-secondary" style="font-size: 0.85rem; font-weight: 600; text-transform: uppercase;">Repeat Purchase Rate</span>
+                    <h3 class="mb-0 mt-1" style="font-weight: 800; font-family: var(--font-heading);">{{ repeat_stats.repeat_rate }}%</h3>
+                    <p class="text-muted mb-0 mt-1" style="font-size: 0.75rem;">Share of returning buyers</p>
+                </div>
+                <div class="kpi-icon-container" style="background: rgba(245, 158, 11, 0.15); color: #f59e0b;">
+                    <i class="fa-solid fa-percent"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Customer Segments Breakdown -->
+    <div class="glass-card mb-4">
+        <h4 class="mb-3" style="font-weight: 700;">Customer Spend Segments</h4>
+        <p class="text-secondary mb-4" style="font-size: 0.9rem;">
+            Customers categorized based on their lifetime spend value (LTV): VIP Spenders (&gt;=$300), Consistent Spenders ($100-$300), and Occasional Buyers (&lt;$100).
+        </p>
+        
+        <div class="row g-4">
+            {% for seg in segments %}
+            <div class="col-lg-4">
+                <div class="p-3 rounded h-100" style="background: rgba(255,255,255,0.015); border: 1px solid var(--border-color);">
+                    <div class="d-flex align-items-center justify-content-between mb-2">
+                        <h6 class="mb-0" style="font-weight: 700; color: var(--text-primary);">
+                            {% if 'VIP' in seg.segment %}
+                                <i class="fa-solid fa-gem text-primary me-2"></i>VIP Customers
+                            {% elif 'Consistent' in seg.segment %}
+                                <i class="fa-solid fa-handshake text-accent me-2"></i>Consistent Spenders
+                            {% else %}
+                                <i class="fa-solid fa-leaf text-warning me-2"></i>Occasional Buyers
+                            {% endif %}
+                        </h6>
+                        <span class="badge-pill badge-info">{{ seg.customer_count }} accounts</span>
+                    </div>
+                    <div class="mt-3">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <span class="text-muted" style="font-size: 0.8rem;">Total Spend:</span>
+                            <span style="font-weight: 700; font-family: var(--font-heading);">${{ "{:,.2f}".format(seg.total_segment_spending) }}</span>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="text-muted" style="font-size: 0.8rem;">Avg Spend/Cust:</span>
+                            <span style="font-weight: 700; font-family: var(--font-heading);">${{ "{:,.2f}".format(seg.avg_segment_spending) }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- Side-by-side Tables (Top 10 vs Bottom 10) -->
+    <div class="row g-4">
+        <!-- Top 10 High Value Spenders -->
+        <div class="col-lg-6">
+            <div class="glass-card">
+                <div class="chart-header">
+                    <h5 class="chart-title"><i class="fa-solid fa-crown text-warning me-1"></i> Top 10 Spending Customers (VIPs)</h5>
+                </div>
+                <div class="custom-table-container">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th class="text-end">Orders</th>
+                                <th class="text-end">Total Spent</th>
+                                <th class="text-end">ATV</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for c in top_customers %}
+                            <tr>
+                                <td>
+                                    <div style="font-weight: 600; color: var(--text-primary);">{{ c.customer_name }}</div>
+                                    <span class="text-muted" style="font-size: 0.75rem;">ID: {{ c.customer_id }}</span>
+                                </td>
+                                <td class="text-end" style="font-weight: 500;">{{ c.order_count }}</td>
+                                <td class="text-end" style="font-weight: 700; color: var(--primary);">${{ "{:,.2f}".format(c.total_spending) }}</td>
+                                <td class="text-end" style="font-weight: 600;">${{ "{:,.2f}".format(c.customer_atv) }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom 10 Low Value Spenders -->
+        <div class="col-lg-6">
+            <div class="glass-card">
+                <div class="chart-header">
+                    <h5 class="chart-title"><i class="fa-solid fa-circle-exclamation text-danger me-1"></i> Bottom 10 Spending Customers</h5>
+                </div>
+                <div class="custom-table-container">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th class="text-end">Orders</th>
+                                <th class="text-end">Total Spent</th>
+                                <th class="text-end">ATV</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for c in bottom_customers %}
+                            <tr>
+                                <td>
+                                    <div style="font-weight: 600; color: var(--text-primary);">{{ c.customer_name }}</div>
+                                    <span class="text-muted" style="font-size: 0.75rem;">ID: {{ c.customer_id }}</span>
+                                </td>
+                                <td class="text-end" style="font-weight: 500;">{{ c.order_count }}</td>
+                                <td class="text-end" style="font-weight: 700; color: var(--text-secondary);">${{ "{:,.2f}".format(c.total_spending) }}</td>
+                                <td class="text-end" style="font-weight: 600;">${{ "{:,.2f}".format(c.customer_atv) }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

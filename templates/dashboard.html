@@ -1,0 +1,157 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard - ATV Analytics{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    <!-- Header with Export Actions -->
+    <div class="content-header flex-wrap gap-3">
+        <div>
+            <h1 class="page-title">Executive Sales Overview</h1>
+            <p class="page-subtitle">
+                Analysis context: <strong>{{ import_stats.file_name }}</strong> 
+                (Imported: {{ import_stats.import_date }})
+            </p>
+        </div>
+        <div class="d-flex align-items-center gap-2 flex-wrap">
+            <a href="{{ url_for('export_pdf') }}" class="btn-premium">
+                <i class="fa-solid fa-file-pdf"></i>
+                <span>Download PDF Report</span>
+            </a>
+            <a href="{{ url_for('export_excel') }}" class="btn-secondary-premium">
+                <i class="fa-solid fa-file-excel text-success"></i>
+                <span>Download Excel Report</span>
+            </a>
+            <a href="{{ url_for('export_csv') }}" class="btn-secondary-premium">
+                <i class="fa-solid fa-file-csv text-info"></i>
+                <span>Export CSV</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- KPI Grid -->
+    <div class="kpi-grid">
+        <!-- Revenue Card -->
+        <div class="glass-card kpi-card kpi-card-revenue">
+            <div class="kpi-info">
+                <span class="kpi-label">Total Revenue</span>
+                <span class="kpi-value">${{ "{:,.2f}".format(kpis.total_revenue) }}</span>
+                <span style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 500; margin-top: 0.2rem;">Gross merchandise value</span>
+            </div>
+            <div class="kpi-icon-container">
+                <i class="fa-solid fa-sack-dollar"></i>
+            </div>
+        </div>
+
+        <!-- ATV Card -->
+        <div class="glass-card kpi-card kpi-card-atv">
+            <div class="kpi-info">
+                <span class="kpi-label">Average Transaction Value (ATV)</span>
+                <span class="kpi-value">${{ "{:,.2f}".format(kpis.atv) }}</span>
+                <span style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 500; margin-top: 0.2rem;">Revenue per checkout ticket</span>
+            </div>
+            <div class="kpi-icon-container">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+        </div>
+
+        <!-- Orders Card -->
+        <div class="glass-card kpi-card kpi-card-orders">
+            <div class="kpi-info">
+                <span class="kpi-label">Total Transactions</span>
+                <span class="kpi-value">{{ "{:,}".format(kpis.total_transactions) }}</span>
+                <span style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 500; margin-top: 0.2rem;">Processed checkout receipts</span>
+            </div>
+            <div class="kpi-icon-container">
+                <i class="fa-solid fa-receipt"></i>
+            </div>
+        </div>
+
+        <!-- Customers Card -->
+        <div class="glass-card kpi-card kpi-card-customers">
+            <div class="kpi-info">
+                <span class="kpi-label">Total Customers</span>
+                <span class="kpi-value">{{ "{:,}".format(kpis.total_customers) }}</span>
+                <span style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 500; margin-top: 0.2rem;">Unique buying profiles</span>
+            </div>
+            <div class="kpi-icon-container">
+                <i class="fa-solid fa-users"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts Grid Section -->
+    <div class="charts-grid">
+        <!-- Monthly Revenue & ATV trend (Full width) -->
+        <div class="glass-card chart-container-full">
+            <div class="chart-header">
+                <h5 class="chart-title">Monthly Revenue & ATV Performance Timeline</h5>
+                <span class="badge-pill badge-info"><i class="fa-solid fa-chart-line"></i> Historical trend</span>
+            </div>
+            <div style="height: 320px; position: relative;">
+                <canvas id="monthlyRevenueChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Category Breakdown -->
+        <div class="glass-card">
+            <div class="chart-header">
+                <h5 class="chart-title">Category-wise Sales Contribution</h5>
+                <span class="badge-pill badge-success"><i class="fa-solid fa-chart-pie"></i> Revenue shares</span>
+            </div>
+            <div style="height: 250px; position: relative;">
+                <canvas id="categorySalesChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Payment Method Distribution -->
+        <div class="glass-card">
+            <div class="chart-header">
+                <h5 class="chart-title">Payment Method Channels</h5>
+                <span class="badge-pill badge-warning"><i class="fa-solid fa-wallet"></i> Receipts breakdown</span>
+            </div>
+            <div style="height: 250px; position: relative;">
+                <canvas id="paymentMethodChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Top 10 Customers -->
+        <div class="glass-card chart-container-full">
+            <div class="chart-header">
+                <h5 class="chart-title">Top 10 Customers by Lifetime Spend</h5>
+                <span class="badge-pill badge-info"><i class="fa-solid fa-crown"></i> High spenders</span>
+            </div>
+            <div style="height: 280px; position: relative;">
+                <canvas id="topCustomersChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Business Insights Panel -->
+    <div class="glass-card mb-4" style="border-left: 4px solid var(--primary);">
+        <h4 class="mb-3" style="font-weight: 700;"><i class="fa-solid fa-lightbulb text-primary me-2"></i>Automated Business Insights</h4>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="p-3 rounded" style="background: rgba(99, 102, 241, 0.04); border: 1px solid var(--border-color);">
+                    <h6 class="mb-2" style="font-weight: 700; color: var(--primary);"><i class="fa-solid fa-basket-shopping me-1"></i> ATV Performance Overview</h6>
+                    <p class="text-secondary mb-0" style="font-size: 0.88rem; line-height: 1.4;">
+                        Your Average Transaction Value is <strong>${{ "{:,.2f}".format(kpis.atv) }}</strong>. This represents the average amount customer spend during checkout checkout sequence. Focus on cross-selling related components during checkout page views to further accelerate order sizes.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="p-3 rounded" style="background: rgba(13, 148, 136, 0.04); border: 1px solid var(--border-color);">
+                    <h6 class="mb-2" style="font-weight: 700; color: var(--accent);"><i class="fa-solid fa-tags me-1"></i> Promotion Strategy Recommendations</h6>
+                    <p class="text-secondary mb-0" style="font-size: 0.88rem; line-height: 1.4;">
+                        To increase ATV, introduce order promotions above the current ATV threshold. For example, offer free shipping or cash-back incentives for shopping carts starting at <strong>${{ "{:,.2f}".format(kpis.atv * 1.2) }}</strong> (representing a 20% elevation).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,164 @@
+{% extends 'base.html' %}
+
+{% block title %}Upload Data - ATV Analytics{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    <div class="content-header">
+        <div>
+            <h1 class="page-title">Import Transaction Data</h1>
+            <p class="page-subtitle">Load sales records to compute Average Transaction Value and customer metrics.</p>
+        </div>
+    </div>
+
+    {% if has_data and import_stats %}
+    <!-- Existing Data Found Card -->
+    <div class="glass-card mb-4" style="border-left: 4px solid var(--success);">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+            <div class="d-flex align-items-center gap-3">
+                <div style="font-size: 2rem; color: var(--success);">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+                <div>
+                    <h5 class="mb-1" style="font-weight: 700;">Active Dataset Found</h5>
+                    <p class="text-secondary mb-0" style="font-size: 0.9rem;">
+                        Currently analyzing: <strong>{{ import_stats.file_name }}</strong> 
+                        (Cleaned: {{ import_stats.cleaned_rows }} records | Revenue: ${{ "{:,.2f}".format(import_stats.total_revenue) }})
+                    </p>
+                </div>
+            </div>
+            <div class="d-flex gap-2">
+                <a href="{{ url_for('dashboard') }}" class="btn-premium">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Go to Dashboard</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="row g-4">
+        <!-- Upload Zone Column -->
+        <div class="col-lg-7">
+            <div class="glass-card h-100 d-flex flex-column justify-content-between" style="padding: 2rem;">
+                <div>
+                    <h4 class="mb-3" style="font-weight: 700;">Upload Transaction File</h4>
+                    <p class="text-secondary mb-4" style="font-size: 0.95rem;">
+                        Select or drag your e-commerce order spreadsheet file to begin. The system will automatically run data deduplication, handle empty fields, format dates, and calculate ATV metrics.
+                    </p>
+                    
+                    <!-- File Upload Form -->
+                    <form id="uploadForm" action="{{ url_for('upload_file') }}" method="POST" enctype="multipart/form-data">
+                        <input type="file" id="fileInput" name="file" accept=".csv, .xlsx, .xls" style="display: none;">
+                        <div class="upload-zone" id="uploadZone">
+                            <div class="upload-icon">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                            </div>
+                            <h5 id="selectedFileText" style="font-weight: 600; color: var(--text-primary);">
+                                Drag & drop transaction file here or <span style="color: var(--primary); text-decoration: underline;">browse files</span>
+                            </h5>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem;">Supports CSV, XLS, XLSX formats (Max 10MB)</p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Load Sample Data Area -->
+                <div class="mt-4 pt-4" style="border-top: 1px solid var(--border-color);">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                        <div>
+                            <h6 class="mb-1" style="font-weight: 700;">Don't have a dataset ready?</h6>
+                            <p class="text-muted mb-0" style="font-size: 0.85rem;">Explore the interactive dashboard immediately using our pre-packaged mockup transaction data.</p>
+                        </div>
+                        
+                        <form id="sampleForm" action="{{ url_for('upload_file') }}" method="POST">
+                            <input type="hidden" name="load_sample" value="true">
+                            <button type="button" id="loadSampleBtn" class="btn-secondary-premium">
+                                <i class="fa-solid fa-wand-magic-sparkles text-primary"></i>
+                                <span>Load Sample Data</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dataset Schema Requirements Column -->
+        <div class="col-lg-5">
+            <div class="glass-card h-100">
+                <h4 class="mb-3" style="font-weight: 700;">Expected File Columns</h4>
+                <p class="text-secondary mb-3" style="font-size: 0.9rem;">
+                    For accurate metrics extraction, verify your spreadsheet contains the following headings:
+                </p>
+                
+                <div class="custom-table-container">
+                    <table class="custom-table" style="font-size: 0.82rem;">
+                        <thead>
+                            <tr>
+                                <th>Header Name</th>
+                                <th>Expected Format</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Transaction ID</strong></td>
+                                <td>Unique transaction identifier</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Customer ID</strong></td>
+                                <td>Unique customer code</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Customer Name</strong></td>
+                                <td>Customer first & last name</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Product Name</strong></td>
+                                <td>Product name string</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Category</strong></td>
+                                <td>Product category category</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Quantity</strong></td>
+                                <td>Numeric integer (e.g. 1, 2, 5)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Unit Price</strong></td>
+                                <td>Numeric decimal (e.g. 29.99)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Order Date</strong></td>
+                                <td>Date/Time string (e.g. YYYY-MM-DD)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Payment Method</strong></td>
+                                <td>Card, UPI, Cash, Wallet, etc.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>City</strong></td>
+                                <td>Customer city name</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Uploading/Processing Progress Screen -->
+<div id="uploadProgressContainer" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(9, 13, 22, 0.85); backdrop-filter: blur(8px); z-index: 1000; align-items: center; justify-content: center;">
+    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white;">
+        <div class="spinner-border text-primary mb-3" role="status" style="width: 3.5rem; height: 3.5rem;">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <h4 style="font-family: var(--font-heading); font-weight: 700;">Processing Transactions...</h4>
+        <p class="text-secondary" style="font-size: 0.95rem;">Deduplicating rows, parsing dates, and computing ATV indexes.</p>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+{% endblock %}
